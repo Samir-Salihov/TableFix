@@ -1,13 +1,16 @@
 import uuid
 from datetime import UTC, date, datetime, timedelta
 
-from sqlalchemy import func, or_, select
+from sqlalchemy import and_, func, or_, select
 from sqlalchemy.ext.asyncio import AsyncSession
 
+from app.core.security import decrypt_registration_password
+from app.models.blocked_email import BlockedEmail
 from app.models.task import Task, TaskStatus
-from app.models.user import User, UserRole
-from app.schemas.admin import AdminUserRead, DailyStat, GlobalAnalytics
+from app.models.user import ApprovalStatus, User, UserRole
+from app.schemas.admin import AdminUserRead, DailyStat, GlobalAnalytics, UserDailyStat
 from app.services.admin_exceptions import AdminSelfActionError, UserNotFoundError
+from app.services.auth_service import normalize_email
 
 
 async def _build_admin_user_read(
@@ -27,15 +30,19 @@ async def _build_admin_user_read(
         name=user.name,
         role=user.role,
         is_blocked=user.is_blocked,
+        approval_status=user.approval_status,
+        onboarding_completed=user.onboarding_completed,
         created_at=user.created_at,
         last_login_at=user.last_login_at,
         task_count=task_count,
+        has_stored_password=bool(user.registration_password_encrypted),
     )
 
 
 async def list_users(
     db: AsyncSession,
     search: str | None = None,
+    status: ApprovalStatus | None = None,
     page: int = 1,
     per_page: int = 20,
 ) -> tuple[list[AdminUserRead], int]:
@@ -51,11 +58,17 @@ async def list_users(
     )
     count_query = select(func.count(User.id))
 
+    filters = []
     if search:
         pattern = f"%{search.strip()}%"
-        filter_clause = or_(User.email.ilike(pattern), User.name.ilike(pattern))
-        base_query = base_query.where(filter_clause)
-        count_query = count_query.where(filter_clause)
+        filters.append(or_(User.email.ilike(pattern), User.name.ilike(pattern)))
+    if status is not None:
+        filters.append(User.approval_status == status)
+
+    if filters:
+        clause = and_(*filters)
+        base_query = base_query.where(clause)
+        count_query = count_query.where(clause)
 
     total_result = await db.execute(count_query)
     total = total_result.scalar_one()
@@ -70,6 +83,68 @@ async def list_users(
         for user, task_count in result.all()
     ]
     return items, total
+
+
+async def get_pending_users_count(db: AsyncSession) -> int:
+    result = await db.execute(
+        select(func.count(User.id)).where(User.approval_status == ApprovalStatus.PENDING)
+    )
+    return int(result.scalar_one())
+
+
+async def approve_user(db: AsyncSession, actor: User, user_id: uuid.UUID) -> AdminUserRead:
+    user = await db.get(User, user_id)
+    if user is None:
+        raise UserNotFoundError
+
+    user.approval_status = ApprovalStatus.APPROVED
+    user.is_blocked = False
+    user.approved_at = datetime.now(UTC)
+    await db.commit()
+    await db.refresh(user)
+    return await _build_admin_user_read(db, user)
+
+
+async def reject_user(
+    db: AsyncSession,
+    actor: User,
+    user_id: uuid.UUID,
+    reason: str | None = None,
+) -> AdminUserRead:
+    if actor.id == user_id:
+        raise AdminSelfActionError
+
+    user = await db.get(User, user_id)
+    if user is None:
+        raise UserNotFoundError
+
+    normalized = normalize_email(user.email)
+    existing_block = await db.execute(
+        select(BlockedEmail).where(BlockedEmail.email == normalized)
+    )
+    if existing_block.scalar_one_or_none() is None:
+        db.add(
+            BlockedEmail(
+                email=normalized,
+                blocked_by=actor.id,
+                reason=reason or "Rejected during registration approval",
+            )
+        )
+
+    user.approval_status = ApprovalStatus.REJECTED
+    user.is_blocked = True
+    await db.commit()
+    await db.refresh(user)
+    return await _build_admin_user_read(db, user)
+
+
+async def get_user_registration_password(db: AsyncSession, user_id: uuid.UUID) -> str:
+    user = await db.get(User, user_id)
+    if user is None:
+        raise UserNotFoundError
+    if not user.registration_password_encrypted:
+        raise UserNotFoundError
+    return decrypt_registration_password(user.registration_password_encrypted)
 
 
 async def update_user_role(
@@ -105,6 +180,8 @@ async def update_user_block(
         raise UserNotFoundError
 
     user.is_blocked = is_blocked
+    if is_blocked and user.approval_status == ApprovalStatus.APPROVED:
+        user.approval_status = ApprovalStatus.REJECTED
     await db.commit()
     await db.refresh(user)
     return await _build_admin_user_read(db, user)
@@ -151,9 +228,43 @@ async def get_global_analytics(db: AsyncSession, days: int = 30) -> GlobalAnalyt
         if row.day is not None
     ]
 
+    total_users_result = await db.execute(select(func.count(User.id)))
+    total_users = int(total_users_result.scalar_one())
+
+    pending_users = await get_pending_users_count(db)
+
+    active_since = datetime.now(UTC) - timedelta(days=7)
+    active_result = await db.execute(
+        select(func.count(User.id)).where(User.last_login_at >= active_since)
+    )
+    active_users_7d = int(active_result.scalar_one())
+
+    new_users_since = datetime.now(UTC) - timedelta(days=days)
+    new_users_result = await db.execute(
+        select(func.count(User.id)).where(User.created_at >= new_users_since)
+    )
+    new_users_30d = int(new_users_result.scalar_one())
+
+    signup_result = await db.execute(
+        select(func.date(User.created_at).label("day"), func.count(User.id))
+        .where(User.created_at >= new_users_since)
+        .group_by(func.date(User.created_at))
+        .order_by(func.date(User.created_at))
+    )
+    daily_user_signups = [
+        UserDailyStat(date=row.day, signups=int(row[1]))
+        for row in signup_result.all()
+        if row.day is not None
+    ]
+
     return GlobalAnalytics(
         total_tables=int(total_tables),
         total_leads_cleaned=int(total_valid),
         junk_rate_percent=junk_rate,
         daily_stats=daily_stats,
+        total_users=total_users,
+        active_users_7d=active_users_7d,
+        pending_users=pending_users,
+        new_users_30d=new_users_30d,
+        daily_user_signups=daily_user_signups,
     )

@@ -17,6 +17,17 @@ class TaskStatus(str, enum.Enum):
     FAILED = "failed"
 
 
+class PipelineStage(str, enum.Enum):
+    FORMAT_REVIEW = "format_review"
+    VALIDATING = "validating"
+    DISTRIBUTING = "distributing"
+    READY = "ready"
+    DRAFTING = "drafting"
+    SENDING = "sending"
+    SENT = "sent"
+    PARTIAL_FAILURE = "partial_failure"
+
+
 class Task(Base):
     __tablename__ = "tasks"
 
@@ -47,6 +58,17 @@ class Task(Base):
     valid_count: Mapped[int] = mapped_column(Integer, default=0, nullable=False)
     removed_count: Mapped[int] = mapped_column(Integer, default=0, nullable=False)
     assignees: Mapped[list | None] = mapped_column(JSONB, nullable=True)
+    assignee_details: Mapped[list | None] = mapped_column(JSONB, nullable=True)
+    format_config: Mapped[dict | None] = mapped_column(JSONB, nullable=True)
+    pipeline_stage: Mapped[PipelineStage] = mapped_column(
+        Enum(
+            PipelineStage,
+            name="pipelinestage",
+            values_callable=lambda enum: [member.value for member in enum],
+        ),
+        default=PipelineStage.FORMAT_REVIEW,
+        nullable=False,
+    )
     filter_template_id: Mapped[uuid.UUID | None] = mapped_column(
         UUID(as_uuid=True),
         ForeignKey("filter_templates.id", ondelete="SET NULL"),

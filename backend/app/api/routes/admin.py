@@ -7,13 +7,14 @@ from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.api.deps import get_current_admin, get_db
 from app.models.system_log import LogType
-from app.models.user import User
+from app.models.user import ApprovalStatus, User
 from app.schemas.admin import (
     AdminBlockUpdate,
     AdminRoleUpdate,
     AdminUserListData,
     AdminUserListMeta,
     AdminUserListResponse,
+    AdminUserPasswordRead,
     AdminUserRead,
     GlobalAnalytics,
     SystemLogListData,
@@ -26,8 +27,12 @@ from app.schemas.admin import (
 from app.schemas.common import ApiResponse
 from app.services.admin_exceptions import AdminSelfActionError, UserNotFoundError
 from app.services.admin_service import (
+    approve_user,
     get_global_analytics,
+    get_pending_users_count,
+    get_user_registration_password,
     list_users,
+    reject_user,
     update_user_block,
     update_user_role,
 )
@@ -37,15 +42,27 @@ from app.services.system_log_service import list_logs
 router = APIRouter(prefix="/admin", tags=["admin"])
 
 
+@router.get("/users/pending-count", response_model=ApiResponse[dict[str, int]])
+async def pending_users_count_route(
+    db: Annotated[AsyncSession, Depends(get_db)],
+    _: Annotated[User, Depends(get_current_admin)],
+) -> ApiResponse[dict[str, int]]:
+    count = await get_pending_users_count(db)
+    return ApiResponse(data={"count": count})
+
+
 @router.get("/users", response_model=AdminUserListResponse)
 async def list_users_route(
     db: Annotated[AsyncSession, Depends(get_db)],
     _: Annotated[User, Depends(get_current_admin)],
     search: str | None = None,
+    status: ApprovalStatus | None = None,
     page: int = Query(default=1, ge=1),
     per_page: int = Query(default=20, ge=1, le=100),
 ) -> AdminUserListResponse:
-    items, total = await list_users(db, search=search, page=page, per_page=per_page)
+    items, total = await list_users(
+        db, search=search, status=status, page=page, per_page=per_page
+    )
     return AdminUserListResponse(
         data=AdminUserListData(items=items),
         meta=AdminUserListMeta(total=total, page=page, per_page=per_page),
@@ -96,6 +113,59 @@ async def update_user_block_route(
         ) from None
 
     return ApiResponse(data=user)
+
+
+@router.put("/users/{user_id}/approve", response_model=ApiResponse[AdminUserRead])
+async def approve_user_route(
+    user_id: uuid.UUID,
+    db: Annotated[AsyncSession, Depends(get_db)],
+    current_admin: Annotated[User, Depends(get_current_admin)],
+) -> ApiResponse[AdminUserRead]:
+    try:
+        user = await approve_user(db, current_admin, user_id)
+    except UserNotFoundError:
+        raise HTTPException(
+            status_code=status.HTTP_404_NOT_FOUND,
+            detail={"detail": "User not found", "code": "USER_NOT_FOUND"},
+        ) from None
+    return ApiResponse(data=user)
+
+
+@router.put("/users/{user_id}/reject", response_model=ApiResponse[AdminUserRead])
+async def reject_user_route(
+    user_id: uuid.UUID,
+    db: Annotated[AsyncSession, Depends(get_db)],
+    current_admin: Annotated[User, Depends(get_current_admin)],
+) -> ApiResponse[AdminUserRead]:
+    try:
+        user = await reject_user(db, current_admin, user_id)
+    except UserNotFoundError:
+        raise HTTPException(
+            status_code=status.HTTP_404_NOT_FOUND,
+            detail={"detail": "User not found", "code": "USER_NOT_FOUND"},
+        ) from None
+    except AdminSelfActionError:
+        raise HTTPException(
+            status_code=status.HTTP_400_BAD_REQUEST,
+            detail={"detail": "Cannot reject yourself", "code": "ADMIN_SELF_ACTION"},
+        ) from None
+    return ApiResponse(data=user)
+
+
+@router.get("/users/{user_id}/password", response_model=ApiResponse[AdminUserPasswordRead])
+async def get_user_password_route(
+    user_id: uuid.UUID,
+    db: Annotated[AsyncSession, Depends(get_db)],
+    _: Annotated[User, Depends(get_current_admin)],
+) -> ApiResponse[AdminUserPasswordRead]:
+    try:
+        password = await get_user_registration_password(db, user_id)
+    except UserNotFoundError:
+        raise HTTPException(
+            status_code=status.HTTP_404_NOT_FOUND,
+            detail={"detail": "Password not available", "code": "PASSWORD_NOT_FOUND"},
+        ) from None
+    return ApiResponse(data=AdminUserPasswordRead(password=password))
 
 
 @router.get("/analytics", response_model=ApiResponse[GlobalAnalytics])

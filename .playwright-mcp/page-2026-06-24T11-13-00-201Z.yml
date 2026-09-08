@@ -1,0 +1,84 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - complementary [ref=e4]:
+        - generic [ref=e5]:
+          - generic [ref=e6]: TableFix
+          - button "Свернуть меню" [ref=e7]:
+            - img [ref=e8]
+        - navigation [ref=e10]:
+          - link "Главная" [ref=e11] [cursor=pointer]:
+            - /url: /ru
+            - img [ref=e12]
+            - text: Главная
+          - link "Загрузка" [ref=e17] [cursor=pointer]:
+            - /url: /ru/upload
+            - img [ref=e18]
+            - text: Загрузка
+          - link "История" [ref=e21] [cursor=pointer]:
+            - /url: /ru/history
+            - img [ref=e22]
+            - text: История
+          - link "Шаблоны" [ref=e26] [cursor=pointer]:
+            - /url: /ru/templates
+            - img [ref=e27]
+            - text: Шаблоны
+          - link "Webhooks" [ref=e31] [cursor=pointer]:
+            - /url: /ru/webhooks
+            - img [ref=e32]
+            - text: Webhooks
+          - link "Обучение" [ref=e36] [cursor=pointer]:
+            - /url: /ru/onboarding
+            - img [ref=e37]
+            - text: Обучение
+          - link "Настройки" [ref=e39] [cursor=pointer]:
+            - /url: /ru/settings
+            - img [ref=e40]
+            - text: Настройки
+          - link "Админ" [ref=e43] [cursor=pointer]:
+            - /url: /ru/admin
+            - img [ref=e44]
+            - text: Админ
+      - generic [ref=e46]:
+        - banner [ref=e47]:
+          - generic [ref=e48]:
+            - generic [ref=e49]:
+              - button "ru" [ref=e50]
+              - button "en" [ref=e51]
+            - generic [ref=e53]:
+              - button "Stone" [ref=e54]
+              - button "Amber" [ref=e55]
+              - button "Orange" [ref=e56]
+              - button "Rose" [ref=e57]
+            - button "Переключить тему" [ref=e58]:
+              - img
+              - generic [ref=e59]: Переключить тему
+            - button "AD admin" [ref=e60]:
+              - generic [ref=e62]: AD
+              - generic [ref=e63]: admin
+        - main [ref=e64]:
+          - generic [ref=e65]:
+            - generic [ref=e66]:
+              - heading "Загрузка таблицы" [level=1] [ref=e67]
+              - paragraph [ref=e68]: Загрузите CRM-выгрузку (.xlsx, .xls, .html) — система определит формат автоматически
+            - generic [ref=e69]:
+              - generic [ref=e71]: Файл и ответственные
+              - generic [ref=e72]:
+                - button "Перетащите файл сюда или нажмите для выбора Поддерживаются .xlsx, .xls (HTML), .html" [ref=e73] [cursor=pointer]:
+                  - img [ref=e74]
+                  - generic [ref=e77]:
+                    - paragraph [ref=e78]: Перетащите файл сюда или нажмите для выбора
+                    - paragraph [ref=e79]: Поддерживаются .xlsx, .xls (HTML), .html
+                - generic [ref=e81]:
+                  - generic [ref=e82]: Ответственные
+                  - generic [ref=e84]:
+                    - textbox "Имя ответственного" [ref=e85]
+                    - textbox "Gmail ответственного" [ref=e86]
+                  - button "Добавить" [ref=e87]:
+                    - img
+                    - text: Добавить
+                - button "Обработать" [disabled]
+    - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e93] [cursor=pointer]:
+    - img [ref=e94]
+  - alert [ref=e97]

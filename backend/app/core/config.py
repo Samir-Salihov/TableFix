@@ -15,10 +15,8 @@ class Settings(BaseSettings):
     DATABASE_URL: str
     SECRET_KEY: str
     CORS_ORIGINS: Annotated[list[str], NoDecode] = [
-        "http://localhost:3000",
-        "http://localhost:3001",
-        "http://127.0.0.1:3000",
-        "http://127.0.0.1:3001",
+        "http://localhost:3003",
+        "http://127.0.0.1:3003",
     ]
     JWT_ALGORITHM: str = "HS256"
     ACCESS_TOKEN_EXPIRE_MINUTES: int = 60
@@ -27,6 +25,11 @@ class Settings(BaseSettings):
     MAX_UPLOAD_SIZE_MB: int = 10
     SMTP_TIMEOUT_SEC: int = 5
     SMTP_RATE_LIMIT_SEC: float = 0.5
+    GOOGLE_CLIENT_ID: str = ""
+    GOOGLE_CLIENT_SECRET: str = ""
+    GOOGLE_REDIRECT_URI: str = "http://localhost:8001/api/v1/gmail/callback"
+    GMAIL_BCC_BATCH_SIZE: int = 450
+    FRONTEND_URL: str = "http://localhost:3003"
 
     @field_validator("CORS_ORIGINS", mode="before")
     @classmethod

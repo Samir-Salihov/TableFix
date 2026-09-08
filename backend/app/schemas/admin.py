@@ -4,7 +4,7 @@ from datetime import date, datetime
 from pydantic import BaseModel, ConfigDict, Field
 
 from app.models.system_log import LogLevel, LogType
-from app.models.user import UserRole
+from app.models.user import ApprovalStatus, UserRole
 
 
 class AdminUserRead(BaseModel):
@@ -15,9 +15,16 @@ class AdminUserRead(BaseModel):
     name: str
     role: UserRole
     is_blocked: bool
+    approval_status: ApprovalStatus
+    onboarding_completed: bool
     created_at: datetime
     last_login_at: datetime | None
     task_count: int = 0
+    has_stored_password: bool = False
+
+
+class AdminUserPasswordRead(BaseModel):
+    password: str
 
 
 class AdminUserListMeta(BaseModel):
@@ -50,11 +57,21 @@ class DailyStat(BaseModel):
     removed_count: int
 
 
+class UserDailyStat(BaseModel):
+    date: date
+    signups: int
+
+
 class GlobalAnalytics(BaseModel):
     total_tables: int
     total_leads_cleaned: int
     junk_rate_percent: float
     daily_stats: list[DailyStat]
+    total_users: int = 0
+    active_users_7d: int = 0
+    pending_users: int = 0
+    new_users_30d: int = 0
+    daily_user_signups: list[UserDailyStat] = []
 
 
 class SystemLogRead(BaseModel):

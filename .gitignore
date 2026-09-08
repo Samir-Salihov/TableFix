@@ -1,0 +1,35 @@
+.cursor/
+.cursorrules
+/node_modules/
+/dist/
+/build/
+/dist.zip
+/build.zip
+/dist.zip.sha256
+/build.zip.sha256
+/dist.zip.sha256.txt
+/build.zip.sha256.txt
+/dist.zip.sha256.txt.sha256
+/build.zip.sha256.txt.sha256
+
+# Backend
+backend/.env
+backend/.venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/uploads/
+*.pyc
+
+# Vercel
+.vercel/
+frontend/.vercel/
+
+# Frontend
+frontend/.env
+frontend/.env.local
+frontend/.env*.local
+
+# Deploy secrets (never commit)
+deploy/secrets/
+*.pem
+*.key

@@ -1,0 +1,92 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - complementary [ref=e4]:
+        - generic [ref=e6]: TableFix
+        - navigation [ref=e7]:
+          - link "Главная" [ref=e8] [cursor=pointer]:
+            - /url: /ru
+            - img [ref=e9]
+            - text: Главная
+          - link "Загрузка" [ref=e14] [cursor=pointer]:
+            - /url: /ru/upload
+            - img [ref=e15]
+            - text: Загрузка
+          - link "История" [ref=e18] [cursor=pointer]:
+            - /url: /ru/history
+            - img [ref=e19]
+            - text: История
+          - link "Шаблоны" [ref=e23] [cursor=pointer]:
+            - /url: /ru/templates
+            - img [ref=e24]
+            - text: Шаблоны
+          - link "Webhooks" [ref=e28] [cursor=pointer]:
+            - /url: /ru/webhooks
+            - img [ref=e29]
+            - text: Webhooks
+          - link "Настройки" [ref=e33] [cursor=pointer]:
+            - /url: /ru/settings
+            - img [ref=e34]
+            - text: Настройки
+      - generic [ref=e37]:
+        - banner [ref=e38]:
+          - generic [ref=e39]:
+            - generic [ref=e40]:
+              - button "ru" [ref=e41]
+              - button "en" [ref=e42]
+            - generic [ref=e44]:
+              - button "Stone" [ref=e45]
+              - button "Amber" [ref=e46]
+              - button "Orange" [ref=e47]
+              - button "Rose" [ref=e48]
+            - button "Переключить тему" [ref=e49]:
+              - img
+              - generic [ref=e50]: Переключить тему
+            - button "E2 e2e@test.com" [ref=e51]:
+              - generic [ref=e53]: E2
+              - generic [ref=e54]: e2e@test.com
+        - main [ref=e55]:
+          - generic [ref=e56]:
+            - generic [ref=e57]:
+              - heading "Webhooks" [level=1] [ref=e58]
+              - paragraph [ref=e59]: HTTP-уведомления при завершении или ошибке задач
+            - generic [ref=e60]:
+              - generic [ref=e62]: Добавить webhook
+              - generic [ref=e64]:
+                - generic [ref=e65]:
+                  - generic [ref=e66]: URL webhook
+                  - textbox "URL webhook" [ref=e67]:
+                    - /placeholder: https://example.com/webhook
+                - generic [ref=e68]:
+                  - paragraph [ref=e69]: События
+                  - generic [ref=e70]:
+                    - generic [ref=e71]:
+                      - checkbox "Задача завершена" [checked] [ref=e72]
+                      - text: Задача завершена
+                    - generic [ref=e73]:
+                      - checkbox "Задача с ошибкой" [ref=e74]
+                      - text: Задача с ошибкой
+                - generic [ref=e75]:
+                  - checkbox "Активен" [checked] [ref=e76]
+                  - text: Активен
+                - button "Добавить webhook" [disabled]
+            - generic [ref=e77]:
+              - generic [ref=e79]: Настроенные webhooks
+              - generic [ref=e100]:
+                - generic [ref=e101]:
+                  - paragraph [ref=e102]: https://httpbin.org/post
+                  - generic [ref=e104]: Задача завершена
+                - generic [ref=e105]:
+                  - button "Тест" [ref=e106]:
+                    - img
+                    - text: Тест
+                  - button "Удалить" [ref=e107]:
+                    - img
+                    - text: Удалить
+            - generic [ref=e84]:
+              - generic [ref=e86]: История отправок
+              - paragraph [ref=e108]: Отправок пока нет
+    - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e94] [cursor=pointer]:
+    - img [ref=e95]
+  - alert [ref=e98]

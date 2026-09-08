@@ -1,0 +1,4 @@
+[     104ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[     117ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[   62771ms] [ERROR] Access to fetch at 'http://localhost:8001/api/v1/tasks/b1fb7167-fdf3-4bf3-b9e6-dfaad1190ad9/distribute' from origin 'http://localhost:3000' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://localhost:3000/ru/upload:0
+[   62771ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:8001/api/v1/tasks/b1fb7167-fdf3-4bf3-b9e6-dfaad1190ad9/distribute:0

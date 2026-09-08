@@ -6,20 +6,29 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from app.api.deps import get_current_user, get_current_user_for_refresh, get_db
 from app.core.security import create_access_token
 from app.models.system_log import LogLevel, LogType
-from app.models.user import User
+from app.models.user import ApprovalStatus, User
 from app.schemas.common import ApiResponse
 from app.schemas.user import (
     AuthLoginData,
-    AuthRegisterData,
+    RegisterPendingData,
     UserLogin,
     UserRead,
     UserRegister,
 )
-from app.services.auth_service import authenticate_user, record_login, register_user
+from app.services.auth_service import (
+    authenticate_user,
+    get_user_by_email,
+    normalize_email,
+    record_login,
+    register_user,
+)
 from app.services.exceptions import (
+    EmailAlreadyApprovedError,
+    EmailBlockedError,
+    EmailPendingApprovalError,
     InvalidCredentialsError,
-    UserAlreadyExistsError,
     UserBlockedError,
+    UserPendingApprovalError,
 )
 from app.services.system_log_service import log_event
 
@@ -30,19 +39,35 @@ def _create_token_for_user(user: User) -> str:
     return create_access_token(subject=str(user.id))
 
 
-@router.post("/register", response_model=ApiResponse[AuthRegisterData])
+@router.post("/register", response_model=ApiResponse[RegisterPendingData], status_code=201)
 async def register(
     body: UserRegister,
     db: Annotated[AsyncSession, Depends(get_db)],
-) -> ApiResponse[AuthRegisterData]:
+) -> ApiResponse[RegisterPendingData]:
     try:
-        user = await register_user(db, body.email, body.password)
-    except UserAlreadyExistsError:
+        user = await register_user(db, body.email, body.password, body.name)
+    except EmailPendingApprovalError:
         raise HTTPException(
             status_code=status.HTTP_409_CONFLICT,
             detail={
-                "detail": "Email is already registered",
-                "code": "EMAIL_ALREADY_REGISTERED",
+                "detail": "Registration is already pending admin approval",
+                "code": "EMAIL_PENDING_APPROVAL",
+            },
+        ) from None
+    except EmailAlreadyApprovedError:
+        raise HTTPException(
+            status_code=status.HTTP_409_CONFLICT,
+            detail={
+                "detail": "Admin has approved this email — please sign in",
+                "code": "EMAIL_ALREADY_APPROVED",
+            },
+        ) from None
+    except EmailBlockedError:
+        raise HTTPException(
+            status_code=status.HTTP_403_FORBIDDEN,
+            detail={
+                "detail": "This email is blocked and cannot register",
+                "code": "EMAIL_BLOCKED",
             },
         ) from None
 
@@ -50,17 +75,29 @@ async def register(
         db,
         LogType.AUTH,
         LogLevel.INFO,
-        f"User registered: {user.email}",
+        f"User registration pending approval: {user.email}",
         user_id=user.id,
         metadata={"email": user.email},
     )
 
     return ApiResponse(
-        data=AuthRegisterData(
+        data=RegisterPendingData(
             user=UserRead.model_validate(user),
-            access_token=_create_token_for_user(user),
+            message="Registration pending admin approval",
         )
     )
+
+
+@router.get("/registration-status", response_model=ApiResponse[dict[str, str]])
+async def registration_status(
+    email: str,
+    db: Annotated[AsyncSession, Depends(get_db)],
+) -> ApiResponse[dict[str, str]]:
+    user = await get_user_by_email(db, email)
+    if user is None:
+        return ApiResponse(data={"status": "not_found"})
+
+    return ApiResponse(data={"status": user.approval_status.value})
 
 
 @router.post("/login", response_model=ApiResponse[AuthLoginData])
@@ -75,20 +112,28 @@ async def login(
             db,
             LogType.AUTH,
             LogLevel.WARNING,
-            f"Failed login attempt: {body.email}",
-            metadata={"email": body.email},
+            f"Failed login attempt: {normalize_email(body.email)}",
+            metadata={"email": normalize_email(body.email)},
         )
         raise HTTPException(
             status_code=status.HTTP_401_UNAUTHORIZED,
             detail={"detail": "Invalid email or password", "code": "INVALID_CREDENTIALS"},
+        ) from None
+    except UserPendingApprovalError:
+        raise HTTPException(
+            status_code=status.HTTP_403_FORBIDDEN,
+            detail={
+                "detail": "Account is pending admin approval",
+                "code": "USER_PENDING_APPROVAL",
+            },
         ) from None
     except UserBlockedError:
         await log_event(
             db,
             LogType.AUTH,
             LogLevel.WARNING,
-            f"Blocked user login attempt: {body.email}",
-            metadata={"email": body.email},
+            f"Blocked user login attempt: {normalize_email(body.email)}",
+            metadata={"email": normalize_email(body.email)},
         )
         raise HTTPException(
             status_code=status.HTTP_403_FORBIDDEN,
@@ -114,6 +159,11 @@ async def login(
 async def refresh(
     current_user: Annotated[User, Depends(get_current_user_for_refresh)],
 ) -> ApiResponse[AuthLoginData]:
+    if current_user.approval_status != ApprovalStatus.APPROVED:
+        raise HTTPException(
+            status_code=status.HTTP_403_FORBIDDEN,
+            detail={"detail": "User account is not approved", "code": "USER_NOT_APPROVED"},
+        )
     return ApiResponse(
         data=AuthLoginData(access_token=_create_token_for_user(current_user))
     )

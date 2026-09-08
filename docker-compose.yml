@@ -1,0 +1,71 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: tablefix
+      POSTGRES_PASSWORD: tablefix123
+      POSTGRES_DB: tablefix_dev
+    ports:
+      - "5433:5432"
+    volumes:
+      - tablefix_pgdata:/var/lib/postgresql/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U tablefix -d tablefix_dev"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: redis:7
+    ports:
+      - "6379:6379"
+    restart: unless-stopped
+
+  api:
+    build:
+      context: ./backend
+    ports:
+      - "8001:8000"
+    environment:
+      DATABASE_URL: postgresql+asyncpg://tablefix:tablefix123@postgres:5432/tablefix_dev
+      REDIS_URL: redis://redis:6379/0
+      SECRET_KEY: change-me-to-a-random-secret-key
+      CORS_ORIGINS: http://localhost:3003,http://127.0.0.1:3003
+      UPLOAD_DIR: uploads
+      FRONTEND_URL: http://localhost:3003
+    volumes:
+      - ./backend/uploads:/app/uploads
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_started
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "python -c \"import urllib.request; urllib.request.urlopen('http://localhost:8000/health')\""]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 15s
+
+  celery-worker:
+    build:
+      context: ./backend
+    command: celery -A app.workers.celery_app worker --loglevel=info
+    environment:
+      DATABASE_URL: postgresql+asyncpg://tablefix:tablefix123@postgres:5432/tablefix_dev
+      REDIS_URL: redis://redis:6379/0
+      SECRET_KEY: change-me-to-a-random-secret-key
+      UPLOAD_DIR: uploads
+    volumes:
+      - ./backend/uploads:/app/uploads
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_started
+    restart: unless-stopped
+
+volumes:
+  tablefix_pgdata:

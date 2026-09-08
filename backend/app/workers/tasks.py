@@ -3,7 +3,7 @@ from datetime import UTC, datetime
 
 from app.core.sync_database import SessionLocal
 from app.models.system_log import LogLevel, LogType
-from app.models.task import Task, TaskStatus
+from app.models.task import PipelineStage, Task, TaskStatus
 from app.services.system_log_service import log_event_sync
 from app.services.table_processor import TableFormatError, process_table
 from app.services.webhook_service import dispatch_webhooks
@@ -38,6 +38,7 @@ def process_table_task(task_id: str) -> None:
             return
 
         task.status = TaskStatus.PROCESSING
+        task.pipeline_stage = PipelineStage.VALIDATING
         db.commit()
 
         process_table(db, task_uuid)
@@ -68,5 +69,16 @@ def process_table_task(task_id: str) -> None:
             _log_task_failure(db, task, str(exc))
             _notify_webhooks(db, task, "task.failed")
         raise
+    finally:
+        db.close()
+
+
+@celery_app.task(name="send_campaign")
+def send_campaign_task(campaign_id: str) -> None:
+    from app.services.campaign_service import process_campaign_send
+
+    db = SessionLocal()
+    try:
+        process_campaign_send(db, uuid.UUID(campaign_id))
     finally:
         db.close()

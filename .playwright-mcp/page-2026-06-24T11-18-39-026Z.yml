@@ -1,0 +1,104 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - complementary [ref=e4]:
+        - generic [ref=e5]:
+          - generic [ref=e6]: TableFix
+          - button "Свернуть меню" [ref=e7]:
+            - img [ref=e8]
+        - navigation [ref=e10]:
+          - link "Главная" [ref=e11] [cursor=pointer]:
+            - /url: /ru
+            - img [ref=e12]
+            - text: Главная
+          - link "Загрузка" [ref=e17] [cursor=pointer]:
+            - /url: /ru/upload
+            - img [ref=e18]
+            - text: Загрузка
+          - link "История" [ref=e21] [cursor=pointer]:
+            - /url: /ru/history
+            - img [ref=e22]
+            - text: История
+          - link "Шаблоны" [ref=e26] [cursor=pointer]:
+            - /url: /ru/templates
+            - img [ref=e27]
+            - text: Шаблоны
+          - link "Webhooks" [ref=e31] [cursor=pointer]:
+            - /url: /ru/webhooks
+            - img [ref=e32]
+            - text: Webhooks
+          - link "Обучение" [ref=e36] [cursor=pointer]:
+            - /url: /ru/onboarding
+            - img [ref=e37]
+            - text: Обучение
+          - link "Настройки" [ref=e39] [cursor=pointer]:
+            - /url: /ru/settings
+            - img [ref=e40]
+            - text: Настройки
+          - link "Админ" [ref=e73] [cursor=pointer]:
+            - /url: /ru/admin
+            - img [ref=e74]
+            - text: Админ
+      - generic [ref=e43]:
+        - banner [ref=e44]:
+          - generic [ref=e45]:
+            - generic [ref=e46]:
+              - button "ru" [ref=e47]
+              - button "en" [ref=e48]
+            - generic [ref=e50]:
+              - button "Stone" [ref=e51]
+              - button "Amber" [ref=e52]
+              - button "Orange" [ref=e53]
+              - button "Rose" [ref=e54]
+            - button "Переключить тему" [ref=e55]:
+              - img
+              - generic [ref=e56]: Переключить тему
+            - button "admin admin" [ref=e76]:
+              - img "admin" [ref=e77]
+              - generic [ref=e78]: admin
+        - main [ref=e60]:
+          - generic [ref=e61]:
+            - generic [ref=e79]:
+              - heading "Рассылка" [level=1] [ref=e80]
+              - paragraph [ref=e81]: test-crm-export.xls
+            - generic [ref=e82]:
+              - generic [ref=e83]:
+                - generic [ref=e85]: Статус обработки
+                - generic [ref=e86]:
+                  - list [ref=e87]:
+                    - listitem [ref=e88]:
+                      - img [ref=e89]
+                      - generic [ref=e92]: Проверка формата
+                    - listitem [ref=e93]:
+                      - img [ref=e94]
+                      - generic [ref=e97]: Валидация email
+                    - listitem [ref=e98]:
+                      - img [ref=e99]
+                      - generic [ref=e102]: Распределение
+                    - listitem [ref=e103]:
+                      - img [ref=e104]
+                      - generic [ref=e106]: Готово к рассылке
+                    - listitem [ref=e107]:
+                      - img [ref=e108]
+                      - generic [ref=e110]: Создание черновика
+                    - listitem [ref=e111]:
+                      - img [ref=e112]
+                      - generic [ref=e114]: Отправка
+                    - listitem [ref=e115]:
+                      - img [ref=e116]
+                      - generic [ref=e118]: Завершено
+                  - paragraph [ref=e120]: "Валидных: 1880, удалено: 109"
+                  - button "Скачать файл" [ref=e121]
+                  - link "Аналитика" [ref=e122] [cursor=pointer]:
+                    - /url: /ru/analytics/40627163-5bff-467b-b39b-e8fb386fbf8f
+              - generic [ref=e123]:
+                - generic [ref=e125]: Настройка рассылки Gmail
+                - generic [ref=e127]:
+                  - paragraph [ref=e128]: "Статус: draft"
+                  - generic [ref=e129]:
+                    - button "Сохранить черновик в Gmail" [ref=e130]
+                    - button "Отправить BCC" [ref=e131]
+    - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e69] [cursor=pointer]:
+    - img [ref=e70]
+  - alert [ref=e132]

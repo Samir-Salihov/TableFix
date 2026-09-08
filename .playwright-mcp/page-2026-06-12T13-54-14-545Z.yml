@@ -1,0 +1,106 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - complementary [ref=e4]:
+        - generic [ref=e6]: TableFix
+        - navigation [ref=e7]:
+          - link "Главная" [ref=e8] [cursor=pointer]:
+            - /url: /ru
+            - img [ref=e9]
+            - text: Главная
+          - link "Загрузка" [ref=e14] [cursor=pointer]:
+            - /url: /ru/upload
+            - img [ref=e15]
+            - text: Загрузка
+          - link "История" [ref=e18] [cursor=pointer]:
+            - /url: /ru/history
+            - img [ref=e19]
+            - text: История
+          - link "Шаблоны" [ref=e23] [cursor=pointer]:
+            - /url: /ru/templates
+            - img [ref=e24]
+            - text: Шаблоны
+          - link "Webhooks" [ref=e28] [cursor=pointer]:
+            - /url: /ru/webhooks
+            - img [ref=e29]
+            - text: Webhooks
+          - link "Настройки" [ref=e33] [cursor=pointer]:
+            - /url: /ru/settings
+            - img [ref=e34]
+            - text: Настройки
+      - generic [ref=e37]:
+        - banner [ref=e38]:
+          - generic [ref=e39]:
+            - generic [ref=e40]:
+              - button "ru" [ref=e41]
+              - button "en" [ref=e42]
+            - generic [ref=e44]:
+              - button "Stone" [ref=e45]
+              - button "Amber" [ref=e46]
+              - button "Orange" [ref=e47]
+              - button "Rose" [ref=e48]
+            - button "Переключить тему" [ref=e49]:
+              - img
+              - generic [ref=e50]: Переключить тему
+            - button "E2 e2e@test.com" [ref=e75]:
+              - generic [ref=e53]: E2
+              - generic [ref=e76]: e2e@test.com
+        - main [ref=e54]:
+          - generic [ref=e55]:
+            - generic [ref=e56]:
+              - generic [ref=e57]:
+                - heading "Шаблоны фильтрации" [level=1] [ref=e58]
+                - paragraph [ref=e59]: Сохраняйте и переиспользуйте настройки валидации
+              - button "Новый шаблон" [active] [ref=e60]
+            - generic [ref=e77]:
+              - generic [ref=e79]: Создать шаблон
+              - generic [ref=e81]:
+                - generic [ref=e82]:
+                  - generic [ref=e83]: Название
+                  - textbox "Название" [ref=e84]:
+                    - /placeholder: Мой пресет фильтрации
+                - generic [ref=e85]:
+                  - generic [ref=e86]: Описание
+                  - textbox "Описание" [ref=e87]:
+                    - /placeholder: Необязательное описание
+                - generic [ref=e88]:
+                  - paragraph [ref=e89]: Шаги валидации
+                  - generic [ref=e90]:
+                    - generic [ref=e91]:
+                      - checkbox "Проверка синтаксиса" [checked] [ref=e92]
+                      - text: Проверка синтаксиса
+                    - generic [ref=e93]:
+                      - checkbox "Gmail / фильтр доменов" [checked] [ref=e94]
+                      - text: Gmail / фильтр доменов
+                    - generic [ref=e95]:
+                      - checkbox "Детекция junk-паттернов" [checked] [ref=e96]
+                      - text: Детекция junk-паттернов
+                    - generic [ref=e97]:
+                      - checkbox "Удаление дубликатов" [checked] [ref=e98]
+                      - text: Удаление дубликатов
+                    - generic [ref=e99]:
+                      - checkbox "MX + SMTP проверка" [checked] [ref=e100]
+                      - text: MX + SMTP проверка
+                - generic [ref=e101]:
+                  - generic [ref=e102]: Кастомные junk-паттерны
+                  - textbox "Кастомные junk-паттерны" [ref=e103]:
+                    - /placeholder: Один паттерн на строку
+                - generic [ref=e104]:
+                  - generic [ref=e105]:
+                    - generic [ref=e106]: Whitelist доменов
+                    - textbox "Whitelist доменов" [ref=e107]:
+                      - /placeholder: Один домен на строку
+                  - generic [ref=e108]:
+                    - generic [ref=e109]: Blacklist доменов
+                    - textbox "Blacklist доменов" [ref=e110]:
+                      - /placeholder: Один домен на строку
+                - generic [ref=e111]:
+                  - button "Создать" [disabled]
+                  - button "Отмена" [ref=e112]
+            - generic [ref=e61]:
+              - generic [ref=e63]: Ваши шаблоны
+              - paragraph [ref=e113]: Шаблонов пока нет
+    - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e71] [cursor=pointer]:
+    - img [ref=e72]
+  - alert [ref=e114]

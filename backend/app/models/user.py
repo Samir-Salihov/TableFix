@@ -19,6 +19,12 @@ class UserRole(str, enum.Enum):
     ADMIN = "admin"
 
 
+class ApprovalStatus(str, enum.Enum):
+    PENDING = "pending"
+    APPROVED = "approved"
+    REJECTED = "rejected"
+
+
 class User(Base):
     __tablename__ = "users"
 
@@ -52,6 +58,24 @@ class User(Base):
     accent_color: Mapped[str | None] = mapped_column(String(32), default="stone", nullable=True)
     locale: Mapped[str] = mapped_column(String(5), default="ru", nullable=False)
     is_blocked: Mapped[bool] = mapped_column(Boolean, default=False, nullable=False)
+    approval_status: Mapped[ApprovalStatus] = mapped_column(
+        Enum(
+            ApprovalStatus,
+            name="approvalstatus",
+            values_callable=lambda enum: [member.value for member in enum],
+        ),
+        default=ApprovalStatus.APPROVED,
+        nullable=False,
+    )
+    registration_password_encrypted: Mapped[str | None] = mapped_column(
+        String(512),
+        nullable=True,
+    )
+    onboarding_completed: Mapped[bool] = mapped_column(Boolean, default=False, nullable=False)
+    approved_at: Mapped[datetime | None] = mapped_column(
+        DateTime(timezone=True),
+        nullable=True,
+    )
     last_login_at: Mapped[datetime | None] = mapped_column(
         DateTime(timezone=True),
         nullable=True,

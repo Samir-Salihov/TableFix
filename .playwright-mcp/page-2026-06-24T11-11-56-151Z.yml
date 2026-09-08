@@ -1,0 +1,62 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - complementary [ref=e4]:
+        - generic [ref=e5]:
+          - generic [ref=e6]: TableFix Admin
+          - button "Свернуть меню" [ref=e7]:
+            - img [ref=e8]
+        - navigation [ref=e10]:
+          - link "Обзор" [ref=e11] [cursor=pointer]:
+            - /url: /ru/admin
+            - img [ref=e12]
+            - text: Обзор
+          - link "Пользователи" [ref=e14] [cursor=pointer]:
+            - /url: /ru/admin/users
+            - img [ref=e15]
+            - text: Пользователи
+          - link "Аналитика" [ref=e20] [cursor=pointer]:
+            - /url: /ru/admin/analytics
+            - img [ref=e21]
+            - text: Аналитика
+          - link "Шаблоны" [ref=e23] [cursor=pointer]:
+            - /url: /ru/admin/templates
+            - img [ref=e24]
+            - text: Шаблоны
+          - link "Настройки" [ref=e28] [cursor=pointer]:
+            - /url: /ru/admin/settings
+            - img [ref=e29]
+            - text: Настройки
+          - link "Логи" [ref=e32] [cursor=pointer]:
+            - /url: /ru/admin/logs
+            - img [ref=e33]
+            - text: Логи
+          - link "В приложение" [ref=e36] [cursor=pointer]:
+            - /url: /ru
+            - img [ref=e37]
+            - text: В приложение
+      - generic [ref=e39]:
+        - banner [ref=e40]:
+          - generic [ref=e41]:
+            - generic [ref=e42]:
+              - button "ru" [ref=e43]
+              - button "en" [ref=e44]
+            - generic [ref=e46]:
+              - button "Stone" [ref=e47]
+              - button "Amber" [ref=e48]
+              - button "Orange" [ref=e49]
+              - button "Rose" [ref=e50]
+            - button "Переключить тему" [ref=e51]:
+              - img
+              - generic [ref=e52]: Переключить тему
+            - button "TF" [ref=e53]:
+              - generic [ref=e55]: TF
+        - main [ref=e56]:
+          - generic [ref=e57]:
+            - generic [ref=e58]:
+              - heading "Настройки валидации" [level=1] [ref=e59]
+              - paragraph [ref=e60]: Глобальная конфигурация проверки email
+            - generic [ref=e63]: Глобальные настройки
+    - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e69] [cursor=pointer]:
+    - img [ref=e70]

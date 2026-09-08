@@ -1,0 +1,42 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]:
+          - button "ru" [ref=e6]
+          - button "en" [ref=e7]
+        - generic [ref=e9]:
+          - button "Светлая" [ref=e10]:
+            - img
+            - text: Светлая
+          - button "Тёмная" [ref=e11]:
+            - img
+            - text: Тёмная
+      - generic [ref=e14]:
+        - generic [ref=e16]:
+          - heading "Создать аккаунт" [level=2] [ref=e17]
+          - generic [ref=e19]: или используйте email
+          - textbox "Имя пользователя" [ref=e21]
+          - textbox "Email" [ref=e23]: e2e@test.com
+          - generic [ref=e25]:
+            - textbox "Пароль" [ref=e26]: password123
+            - button "Показать пароль" [ref=e27] [cursor=pointer]:
+              - img [ref=e28]
+          - button "Зарегистрироваться" [ref=e31] [cursor=pointer]
+        - generic [ref=e33]:
+          - heading "Вход в TableFix" [level=2] [ref=e34]
+          - generic [ref=e36]: или используйте email
+          - textbox "Email" [ref=e38]: e2e@test.com
+          - generic [ref=e40]:
+            - textbox "Пароль" [ref=e41]: password123
+            - button "Показать пароль" [ref=e42] [cursor=pointer]:
+              - img [ref=e43]
+          - button "Войти" [ref=e46] [cursor=pointer]
+        - generic [ref=e50]:
+          - heading "Привет!" [level=2] [ref=e51]
+          - paragraph [ref=e52]: Введите данные и начните работу с TableFix
+          - button "РЕГИСТРАЦИЯ" [ref=e53] [cursor=pointer]
+    - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e59] [cursor=pointer]:
+    - img [ref=e60]
+  - alert [ref=e63]

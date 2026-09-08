@@ -1,0 +1,120 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - complementary [ref=e4]:
+        - generic [ref=e6]: TableFix
+        - navigation [ref=e7]:
+          - link "Главная" [ref=e8] [cursor=pointer]:
+            - /url: /ru
+            - img [ref=e9]
+            - text: Главная
+          - link "Загрузка" [ref=e14] [cursor=pointer]:
+            - /url: /ru/upload
+            - img [ref=e15]
+            - text: Загрузка
+          - link "История" [ref=e18] [cursor=pointer]:
+            - /url: /ru/history
+            - img [ref=e19]
+            - text: История
+          - link "Шаблоны" [ref=e23] [cursor=pointer]:
+            - /url: /ru/templates
+            - img [ref=e24]
+            - text: Шаблоны
+          - link "Webhooks" [ref=e28] [cursor=pointer]:
+            - /url: /ru/webhooks
+            - img [ref=e29]
+            - text: Webhooks
+          - link "Настройки" [ref=e33] [cursor=pointer]:
+            - /url: /ru/settings
+            - img [ref=e34]
+            - text: Настройки
+      - generic [ref=e37]:
+        - banner [ref=e38]:
+          - generic [ref=e39]:
+            - generic [ref=e40]:
+              - button "ru" [ref=e41]
+              - button "en" [ref=e42]
+            - generic [ref=e44]:
+              - button "Stone" [ref=e45]
+              - button "Amber" [ref=e46]
+              - button "Orange" [ref=e47]
+              - button "Rose" [ref=e48]
+            - button "Переключить тему" [ref=e49]:
+              - img
+              - generic [ref=e50]: Переключить тему
+            - button "E2 e2e@test.com" [ref=e51]:
+              - generic [ref=e53]: E2
+              - generic [ref=e54]: e2e@test.com
+        - main [ref=e55]:
+          - generic [ref=e93]:
+            - generic [ref=e94]:
+              - generic [ref=e95]:
+                - link "К истории" [ref=e96] [cursor=pointer]:
+                  - /url: /ru/history
+                - heading "Аналитика" [level=1] [ref=e97]
+                - paragraph [ref=e98]: test_leads.xlsx
+              - button "Скачать очищенную таблицу" [ref=e99]:
+                - img
+                - text: Скачать очищенную таблицу
+            - generic [ref=e100]:
+              - generic [ref=e101]:
+                - generic [ref=e103]: Всего строк
+                - paragraph [ref=e105]: "7"
+              - generic [ref=e106]:
+                - generic [ref=e108]: Валидных
+                - paragraph [ref=e110]: "3"
+              - generic [ref=e111]:
+                - generic [ref=e113]: Удалено
+                - paragraph [ref=e115]: "4"
+              - generic [ref=e116]:
+                - generic [ref=e118]: Дублей
+                - paragraph [ref=e120]: "1"
+            - generic [ref=e121]:
+              - generic [ref=e122]:
+                - generic [ref=e124]: Валидные vs удалённые
+                - application [ref=e128]
+              - generic [ref=e129]:
+                - generic [ref=e131]: Распределение по ответственным
+                - application [ref=e135]:
+                  - generic [ref=e146]:
+                    - generic [ref=e149]: Bob
+                    - generic [ref=e150]:
+                      - generic [ref=e152]: "0"
+                      - generic [ref=e154]: "1"
+                      - generic [ref=e156]: "2"
+                      - generic [ref=e158]: "3"
+                      - generic [ref=e160]: "4"
+            - generic [ref=e161]:
+              - generic [ref=e163]: Удалённые строки
+              - table [ref=e166]:
+                - rowgroup [ref=e167]:
+                  - row "ФИО Почта Причина" [ref=e168]:
+                    - columnheader "ФИО" [ref=e169]
+                    - columnheader "Почта" [ref=e170]
+                    - columnheader "Причина" [ref=e171]
+                - rowgroup [ref=e172]:
+                  - row "Корпоративный user@company.com Не Gmail" [ref=e173]:
+                    - cell "Корпоративный" [ref=e174]
+                    - cell "user@company.com" [ref=e175]
+                    - cell "Не Gmail" [ref=e176]:
+                      - generic [ref=e177]: Не Gmail
+                  - row "Тестовый test@gmail.com Мусорный паттерн" [ref=e178]:
+                    - cell "Тестовый" [ref=e179]
+                    - cell "test@gmail.com" [ref=e180]
+                    - cell "Мусорный паттерн" [ref=e181]:
+                      - generic [ref=e182]: Мусорный паттерн
+                  - row "Дубликат ivan.petrov@gmail.com Дубликат" [ref=e183]:
+                    - cell "Дубликат" [ref=e184]
+                    - cell "ivan.petrov@gmail.com" [ref=e185]
+                    - cell "Дубликат" [ref=e186]:
+                      - generic [ref=e187]: Дубликат
+                  - row "Яндекс user@mail.ru Не Gmail" [ref=e188]:
+                    - cell "Яндекс" [ref=e189]
+                    - cell "user@mail.ru" [ref=e190]
+                    - cell "Не Gmail" [ref=e191]:
+                      - generic [ref=e192]: Не Gmail
+    - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e72] [cursor=pointer]:
+    - img [ref=e73]
+  - alert [ref=e76]
+  - generic [ref=e193]: "0"

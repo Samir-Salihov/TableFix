@@ -1,0 +1,116 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - complementary [ref=e4]:
+        - generic [ref=e5]:
+          - generic [ref=e6]: TableFix
+          - button "Свернуть меню" [ref=e7]:
+            - img [ref=e8]
+        - navigation [ref=e10]:
+          - link "Главная" [ref=e11] [cursor=pointer]:
+            - /url: /ru
+            - img [ref=e12]
+            - text: Главная
+          - link "Загрузка" [ref=e17] [cursor=pointer]:
+            - /url: /ru/upload
+            - img [ref=e18]
+            - text: Загрузка
+          - link "История" [ref=e21] [cursor=pointer]:
+            - /url: /ru/history
+            - img [ref=e22]
+            - text: История
+          - link "Шаблоны" [ref=e26] [cursor=pointer]:
+            - /url: /ru/templates
+            - img [ref=e27]
+            - text: Шаблоны
+          - link "Webhooks" [ref=e31] [cursor=pointer]:
+            - /url: /ru/webhooks
+            - img [ref=e32]
+            - text: Webhooks
+          - link "Обучение" [ref=e36] [cursor=pointer]:
+            - /url: /ru/onboarding
+            - img [ref=e37]
+            - text: Обучение
+          - link "Настройки" [ref=e39] [cursor=pointer]:
+            - /url: /ru/settings
+            - img [ref=e40]
+            - text: Настройки
+          - link "Админ" [ref=e43] [cursor=pointer]:
+            - /url: /ru/admin
+            - img [ref=e44]
+            - text: Админ
+      - generic [ref=e46]:
+        - banner [ref=e47]:
+          - generic [ref=e48]:
+            - generic [ref=e49]:
+              - button "ru" [ref=e50]
+              - button "en" [ref=e51]
+            - generic [ref=e53]:
+              - button "Stone" [ref=e54]
+              - button "Amber" [ref=e55]
+              - button "Orange" [ref=e56]
+              - button "Rose" [ref=e57]
+            - button "Переключить тему" [ref=e58]:
+              - img
+              - generic [ref=e59]: Переключить тему
+            - button "admin admin" [ref=e98]:
+              - img "admin" [ref=e99]
+              - generic [ref=e63]: admin
+        - main [ref=e64]:
+          - generic [ref=e227]:
+            - generic [ref=e228]:
+              - heading "Рассылка" [level=1] [ref=e229]
+              - paragraph [ref=e230]: test-crm-export.xls
+            - generic [ref=e231]:
+              - generic [ref=e232]:
+                - generic [ref=e234]: Статус обработки
+                - generic [ref=e235]:
+                  - list [ref=e236]:
+                    - listitem [ref=e237]:
+                      - img [ref=e238]
+                      - generic [ref=e241]: Проверка формата
+                    - listitem [ref=e242]:
+                      - img [ref=e243]
+                      - generic [ref=e246]: Валидация email
+                    - listitem [ref=e247]:
+                      - img [ref=e248]
+                      - generic [ref=e251]: Распределение
+                    - listitem [ref=e252]:
+                      - img [ref=e253]
+                      - generic [ref=e255]: Готово к рассылке
+                    - listitem [ref=e256]:
+                      - img [ref=e257]
+                      - generic [ref=e259]: Создание черновика
+                    - listitem [ref=e260]:
+                      - img [ref=e261]
+                      - generic [ref=e263]: Отправка
+                    - listitem [ref=e264]:
+                      - img [ref=e265]
+                      - generic [ref=e267]: Завершено
+                  - paragraph [ref=e269]: "Валидных: 1880, удалено: 109"
+                  - button "Скачать файл" [ref=e270]
+                  - link "Аналитика" [ref=e271] [cursor=pointer]:
+                    - /url: /ru/analytics/40627163-5bff-467b-b39b-e8fb386fbf8f
+              - generic [ref=e272]:
+                - generic [ref=e274]: Настройка рассылки Gmail
+                - generic [ref=e275]:
+                  - generic [ref=e276]:
+                    - generic [ref=e277]: Режим рассылки
+                    - combobox [ref=e278]:
+                      - option "Каждый отвечает за своих (BCC)" [selected]
+                      - option "Один отправитель (BCC пакетами)"
+                  - generic [ref=e279]:
+                    - generic [ref=e280]: Шаблон письма
+                    - combobox [ref=e281]:
+                      - option "Без шаблона" [selected]
+                  - generic [ref=e282]:
+                    - generic [ref=e283]: Тема
+                    - textbox [ref=e284]
+                  - generic [ref=e285]:
+                    - generic [ref=e286]: Текст письма
+                    - textbox [ref=e287]
+                  - button "Создать кампанию" [ref=e288]
+    - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e93] [cursor=pointer]:
+    - img [ref=e94]
+  - alert [ref=e97]

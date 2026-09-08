@@ -1,0 +1,78 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e64]:
+      - complementary [ref=e65]:
+        - generic [ref=e66]:
+          - generic [ref=e67]: TableFix
+          - button "Свернуть меню" [ref=e68]:
+            - img [ref=e69]
+        - navigation [ref=e71]:
+          - link "Главная" [ref=e72] [cursor=pointer]:
+            - /url: /ru
+            - img [ref=e73]
+            - text: Главная
+          - link "Загрузка" [ref=e78] [cursor=pointer]:
+            - /url: /ru/upload
+            - img [ref=e79]
+            - text: Загрузка
+          - link "История" [ref=e82] [cursor=pointer]:
+            - /url: /ru/history
+            - img [ref=e83]
+            - text: История
+          - link "Шаблоны" [ref=e87] [cursor=pointer]:
+            - /url: /ru/templates
+            - img [ref=e88]
+            - text: Шаблоны
+          - link "Webhooks" [ref=e92] [cursor=pointer]:
+            - /url: /ru/webhooks
+            - img [ref=e93]
+            - text: Webhooks
+          - link "Обучение" [ref=e97] [cursor=pointer]:
+            - /url: /ru/onboarding
+            - img [ref=e98]
+            - text: Обучение
+          - link "Настройки" [ref=e100] [cursor=pointer]:
+            - /url: /ru/settings
+            - img [ref=e101]
+            - text: Настройки
+          - link "Админ" [ref=e104] [cursor=pointer]:
+            - /url: /ru/admin
+            - img [ref=e105]
+            - text: Админ
+      - generic [ref=e107]:
+        - banner [ref=e108]:
+          - generic [ref=e109]:
+            - generic [ref=e110]:
+              - button "ru" [ref=e111]
+              - button "en" [ref=e112]
+            - generic [ref=e114]:
+              - button "Stone" [ref=e115]
+              - button "Amber" [ref=e116]
+              - button "Orange" [ref=e117]
+              - button "Rose" [ref=e118]
+            - button "Переключить тему" [ref=e119]:
+              - img
+              - generic [ref=e120]: Переключить тему
+            - button "admin admin" [ref=e121]:
+              - img "admin" [ref=e123]
+              - generic [ref=e124]: admin
+        - main [ref=e125]:
+          - generic [ref=e126]:
+            - generic [ref=e127]:
+              - heading "Добро пожаловать" [level=1] [ref=e128]
+              - paragraph [ref=e129]: Загружайте таблицы, валидируйте Gmail-адреса и распределяйте лиды
+            - generic [ref=e130]:
+              - link "Загрузить таблицу" [ref=e131] [cursor=pointer]:
+                - /url: /ru/upload
+              - link "История загрузок" [ref=e132] [cursor=pointer]:
+                - /url: /ru/history
+    - region "Notifications alt+T":
+      - list:
+        - listitem [ref=e133]:
+          - button "Close toast" [ref=e134]:
+            - img [ref=e135]
+          - img [ref=e139]
+          - generic [ref=e142]: Вы успешно вошли
+  - button "Open Next.js Dev Tools" [ref=e59] [cursor=pointer]:
+    - img [ref=e60]
+  - alert [ref=e63]

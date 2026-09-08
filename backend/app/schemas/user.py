@@ -4,13 +4,14 @@ from typing import Literal
 
 from pydantic import BaseModel, ConfigDict, EmailStr, Field
 
-from app.models.user import UserRole
+from app.models.user import ApprovalStatus, UserRole
 
 AllowedAccent = Literal["stone", "amber", "orange", "rose"]
 AllowedLocale = Literal["ru", "en"]
 
 
 class UserRegister(BaseModel):
+    name: str = Field(min_length=1, max_length=255)
     email: EmailStr
     password: str = Field(min_length=8)
 
@@ -30,12 +31,19 @@ class UserRead(BaseModel):
     locale: str
     accent_color: str | None
     avatar_url: str | None
+    approval_status: ApprovalStatus
+    onboarding_completed: bool
     created_at: datetime
 
 
 class Token(BaseModel):
     access_token: str
     token_type: str = "bearer"
+
+
+class RegisterPendingData(BaseModel):
+    user: UserRead
+    message: str = "Registration pending admin approval"
 
 
 class AuthRegisterData(BaseModel):
@@ -53,3 +61,4 @@ class UserUpdate(BaseModel):
     avatar_url: str | None = Field(default=None, max_length=512)
     locale: AllowedLocale | None = None
     accent_color: AllowedAccent | None = None
+    onboarding_completed: bool | None = None

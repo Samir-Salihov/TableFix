@@ -47,3 +47,8 @@ class WebhookListMeta(BaseModel):
 class WebhookListResponse(BaseModel):
     data: WebhookListData
     meta: WebhookListMeta
+
+
+class WebhookTestResult(BaseModel):
+    status_code: int | None
+    success: bool

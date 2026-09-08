@@ -1,0 +1,41 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e4]:
+      - banner [ref=e5]:
+        - generic [ref=e6]:
+          - button "Open menu" [ref=e8]:
+            - img
+          - generic [ref=e9]: TableFix
+        - generic [ref=e10]:
+          - generic [ref=e11]:
+            - button "ru" [ref=e12]
+            - button "en" [ref=e13]
+          - button "Toggle theme" [ref=e14]:
+            - img
+            - generic [ref=e15]: Toggle theme
+          - button "E2" [ref=e16]:
+            - generic [ref=e18]: E2
+      - main [ref=e19]:
+        - generic [ref=e20]:
+          - generic [ref=e21]:
+            - heading "Upload table" [level=1] [ref=e22]
+            - paragraph [ref=e23]: Upload .xlsx with ID, ФИО, Почта columns
+          - generic [ref=e24]:
+            - generic [ref=e26]: File and assignees
+            - generic [ref=e27]:
+              - button "Drag and drop .xlsx here or click to browse .xlsx format only" [ref=e28] [cursor=pointer]:
+                - img [ref=e29]
+                - generic [ref=e32]:
+                  - paragraph [ref=e33]: Drag and drop .xlsx here or click to browse
+                  - paragraph [ref=e34]: .xlsx format only
+              - generic [ref=e36]:
+                - generic [ref=e37]: Assignees
+                - textbox "Assignee name" [ref=e40]
+                - button "Add assignee" [ref=e41]:
+                  - img
+                  - text: Add assignee
+              - button "Process" [disabled]
+    - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e47] [cursor=pointer]:
+    - img [ref=e48]
+  - alert [ref=e51]

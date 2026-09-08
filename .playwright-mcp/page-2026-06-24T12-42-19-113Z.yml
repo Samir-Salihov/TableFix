@@ -1,0 +1,66 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - complementary [ref=e4]:
+        - generic [ref=e5]:
+          - generic [ref=e6]: TableFix
+          - button "Свернуть меню" [ref=e7]:
+            - img [ref=e8]
+        - navigation [ref=e10]:
+          - link "Главная" [ref=e11] [cursor=pointer]:
+            - /url: /ru
+            - img [ref=e12]
+            - text: Главная
+          - link "Загрузка" [ref=e17] [cursor=pointer]:
+            - /url: /ru/upload
+            - img [ref=e18]
+            - text: Загрузка
+          - link "История" [ref=e21] [cursor=pointer]:
+            - /url: /ru/history
+            - img [ref=e22]
+            - text: История
+          - link "Шаблоны" [ref=e26] [cursor=pointer]:
+            - /url: /ru/templates
+            - img [ref=e27]
+            - text: Шаблоны
+          - link "Webhooks" [ref=e31] [cursor=pointer]:
+            - /url: /ru/webhooks
+            - img [ref=e32]
+            - text: Webhooks
+          - link "Обучение" [ref=e36] [cursor=pointer]:
+            - /url: /ru/onboarding
+            - img [ref=e37]
+            - text: Обучение
+          - link "Настройки" [ref=e39] [cursor=pointer]:
+            - /url: /ru/settings
+            - img [ref=e40]
+            - text: Настройки
+      - generic [ref=e43]:
+        - banner [ref=e44]:
+          - generic [ref=e45]:
+            - generic [ref=e46]:
+              - button "ru" [ref=e47]
+              - button "en" [ref=e48]
+            - generic [ref=e50]:
+              - button "Stone" [ref=e51]
+              - button "Amber" [ref=e52]
+              - button "Orange" [ref=e53]
+              - button "Rose" [ref=e54]
+            - button "Переключить тему" [ref=e55]:
+              - img
+              - generic [ref=e56]: Переключить тему
+            - button "TF" [ref=e57]:
+              - generic [ref=e59]: TF
+        - main [ref=e60]:
+          - generic [ref=e61]:
+            - generic [ref=e62]:
+              - heading "Добро пожаловать" [level=1] [ref=e63]
+              - paragraph [ref=e64]: Загружайте таблицы, валидируйте Gmail-адреса и распределяйте лиды
+            - generic [ref=e65]:
+              - link "Загрузить таблицу" [ref=e66] [cursor=pointer]:
+                - /url: /ru/upload
+              - link "История загрузок" [ref=e67] [cursor=pointer]:
+                - /url: /ru/history
+    - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e73] [cursor=pointer]:
+    - img [ref=e74]

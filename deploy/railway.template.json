@@ -1,0 +1,66 @@
+{
+  "$schema": "https://railway.com/railway.schema.json",
+  "services": {
+    "postgres": {
+      "image": "postgres:16-alpine",
+      "variables": {
+        "POSTGRES_USER": "tablefix",
+        "POSTGRES_PASSWORD": "${{secret(32)}}",
+        "POSTGRES_DB": "tablefix"
+      }
+    },
+    "redis": {
+      "image": "redis:7-alpine"
+    },
+    "api": {
+      "source": {
+        "repo": ".",
+        "rootDirectory": "backend"
+      },
+      "build": {
+        "builder": "DOCKERFILE",
+        "dockerfilePath": "Dockerfile"
+      },
+      "deploy": {
+        "healthcheckPath": "/health",
+        "healthcheckTimeout": 30
+      },
+      "variables": {
+        "DATABASE_URL": "postgresql+asyncpg://${{postgres.POSTGRES_USER}}:${{postgres.POSTGRES_PASSWORD}}@${{postgres.RAILWAY_PRIVATE_DOMAIN}}:5432/${{postgres.POSTGRES_DB}}",
+        "REDIS_URL": "redis://${{redis.RAILWAY_PRIVATE_DOMAIN}}:6379",
+        "SECRET_KEY": "${{secret(64)}}",
+        "UPLOAD_DIR": "uploads",
+        "MAX_UPLOAD_SIZE_MB": "10",
+        "CORS_ORIGINS": "https://your-app.vercel.app",
+        "FRONTEND_URL": "https://your-app.vercel.app"
+      },
+      "volumes": [
+        {
+          "mountPath": "/app/uploads"
+        }
+      ]
+    },
+    "celery-worker": {
+      "source": {
+        "repo": ".",
+        "rootDirectory": "backend"
+      },
+      "build": {
+        "builder": "DOCKERFILE",
+        "dockerfilePath": "Dockerfile"
+      },
+      "startCommand": "celery -A app.workers.celery_app worker --loglevel=info",
+      "variables": {
+        "DATABASE_URL": "postgresql+asyncpg://${{postgres.POSTGRES_USER}}:${{postgres.POSTGRES_PASSWORD}}@${{postgres.RAILWAY_PRIVATE_DOMAIN}}:5432/${{postgres.POSTGRES_DB}}",
+        "REDIS_URL": "redis://${{redis.RAILWAY_PRIVATE_DOMAIN}}:6379",
+        "SECRET_KEY": "${{api.SECRET_KEY}}",
+        "UPLOAD_DIR": "uploads"
+      },
+      "volumes": [
+        {
+          "mountPath": "/app/uploads"
+        }
+      ]
+    }
+  }
+}

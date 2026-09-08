@@ -1,0 +1,154 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - complementary [ref=e4]:
+        - generic [ref=e5]:
+          - generic [ref=e6]: TableFix
+          - button "Свернуть меню" [ref=e7]:
+            - img [ref=e8]
+        - navigation [ref=e10]:
+          - link "Главная" [ref=e11] [cursor=pointer]:
+            - /url: /ru
+            - img [ref=e12]
+            - text: Главная
+          - link "Загрузка" [ref=e17] [cursor=pointer]:
+            - /url: /ru/upload
+            - img [ref=e18]
+            - text: Загрузка
+          - link "История" [ref=e21] [cursor=pointer]:
+            - /url: /ru/history
+            - img [ref=e22]
+            - text: История
+          - link "Шаблоны" [ref=e26] [cursor=pointer]:
+            - /url: /ru/templates
+            - img [ref=e27]
+            - text: Шаблоны
+          - link "Webhooks" [ref=e31] [cursor=pointer]:
+            - /url: /ru/webhooks
+            - img [ref=e32]
+            - text: Webhooks
+          - link "Обучение" [ref=e36] [cursor=pointer]:
+            - /url: /ru/onboarding
+            - img [ref=e37]
+            - text: Обучение
+          - link "Настройки" [ref=e39] [cursor=pointer]:
+            - /url: /ru/settings
+            - img [ref=e40]
+            - text: Настройки
+          - link "Админ" [ref=e43] [cursor=pointer]:
+            - /url: /ru/admin
+            - img [ref=e44]
+            - text: Админ
+      - generic [ref=e46]:
+        - banner [ref=e47]:
+          - generic [ref=e48]:
+            - generic [ref=e49]:
+              - button "ru" [ref=e50]
+              - button "en" [ref=e51]
+            - generic [ref=e53]:
+              - button "Stone" [ref=e54]
+              - button "Amber" [ref=e55]
+              - button "Orange" [ref=e56]
+              - button "Rose" [ref=e57]
+            - button "Переключить тему" [ref=e58]:
+              - img
+              - generic [ref=e59]: Переключить тему
+            - button "admin admin" [ref=e98]:
+              - img "admin" [ref=e99]
+              - generic [ref=e63]: admin
+        - main [ref=e64]:
+          - generic [ref=e65]:
+            - generic [ref=e66]:
+              - heading "Загрузка таблицы" [level=1] [ref=e67]
+              - paragraph [ref=e68]: Загрузите CRM-выгрузку (.xlsx, .xls, .html) — система определит формат автоматически
+            - generic [ref=e69]:
+              - generic [ref=e71]: Файл и ответственные
+              - generic [ref=e72]:
+                - generic [ref=e101]:
+                  - img [ref=e102]
+                  - generic [ref=e105]:
+                    - paragraph [ref=e106]: test-crm-export.xls
+                    - paragraph [ref=e107]: 297.8 KB · 1989 строк
+                - generic [ref=e108]:
+                  - generic [ref=e109]:
+                    - heading "Сопоставление колонок" [level=3] [ref=e110]
+                    - paragraph [ref=e111]: "Формат: html_table, строк: 1989"
+                  - generic [ref=e112]:
+                    - generic [ref=e113]:
+                      - generic [ref=e114]: Колонка ID
+                      - combobox [ref=e115]:
+                        - option "ID" [selected]
+                        - option "Почта"
+                        - option "Название"
+                        - option "Стадия"
+                    - generic [ref=e116]:
+                      - generic [ref=e117]: Колонка имени
+                      - combobox [ref=e118]:
+                        - option "ID"
+                        - option "Почта"
+                        - option "Название" [selected]
+                        - option "Стадия"
+                    - generic [ref=e119]:
+                      - generic [ref=e120]: Колонка email
+                      - combobox [ref=e121]:
+                        - option "ID"
+                        - option "Почта" [selected]
+                        - option "Название"
+                        - option "Стадия"
+                  - generic [ref=e122]:
+                    - generic [ref=e123]: Дополнительные колонки
+                    - generic [ref=e124]:
+                      - generic [ref=e125]: Стадия
+                      - combobox [ref=e126]:
+                        - option "Игнорировать" [selected]
+                        - option "Фильтровать"
+                  - generic [ref=e127]:
+                    - generic [ref=e128]: Исправлять опечатки Gmail
+                    - combobox [ref=e129]:
+                      - option "Да"
+                      - option "Нет" [selected]
+                  - table [ref=e131]:
+                    - rowgroup [ref=e132]:
+                      - row "ID Название Почта" [ref=e133]:
+                        - columnheader "ID" [ref=e134]
+                        - columnheader "Название" [ref=e135]
+                        - columnheader "Почта" [ref=e136]
+                    - rowgroup [ref=e137]:
+                      - row "826268 Bamiyo destinyrejoice62@gmail.com" [ref=e138]:
+                        - cell "826268" [ref=e139]
+                        - cell "Bamiyo" [ref=e140]
+                        - cell "destinyrejoice62@gmail.com" [ref=e141]
+                      - row "826239 Nobert Lilian nobertlilian5@gmail.com" [ref=e142]:
+                        - cell "826239" [ref=e143]
+                        - cell "Nobert Lilian" [ref=e144]
+                        - cell "nobertlilian5@gmail.com" [ref=e145]
+                      - row "825973 Bil michael Ayii Bilmichael@gmail.com" [ref=e146]:
+                        - cell "825973" [ref=e147]
+                        - cell "Bil michael Ayii" [ref=e148]
+                        - cell "Bilmichael@gmail.com" [ref=e149]
+                      - row "825887 Lizzy gold249 Cassie@gmail.com" [ref=e150]:
+                        - cell "825887" [ref=e151]
+                        - cell "Lizzy gold249" [ref=e152]
+                        - cell "Cassie@gmail.com" [ref=e153]
+                      - row "825886 Margreat Akoth Akothmargreat@ke.email" [ref=e154]:
+                        - cell "825886" [ref=e155]
+                        - cell "Margreat Akoth" [ref=e156]
+                        - cell "Akothmargreat@ke.email" [ref=e157]
+                - generic [ref=e158]:
+                  - generic [ref=e159]: Шаблон фильтрации
+                  - combobox "Шаблон фильтрации" [ref=e160]:
+                    - option "Без шаблона (правила по умолчанию)" [selected]
+                    - option "Дефолт"
+                - generic [ref=e81]:
+                  - generic [ref=e82]: Ответственные
+                  - generic [ref=e84]:
+                    - textbox "Имя ответственного" [ref=e85]
+                    - textbox "Gmail ответственного" [ref=e86]
+                  - button "Добавить" [ref=e87]:
+                    - img
+                    - text: Добавить
+                - button "Обработать" [ref=e161]
+    - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e93] [cursor=pointer]:
+    - img [ref=e94]
+  - alert [ref=e97]

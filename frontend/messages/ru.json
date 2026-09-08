@@ -1,0 +1,520 @@
+{
+  "common": {
+    "appName": "TableFix",
+    "adminTitle": "TableFix Admin",
+    "loading": "Загрузка...",
+    "error": "Произошла ошибка",
+    "retry": "Повторить"
+  },
+  "theme": {
+    "light": "Светлая",
+    "dark": "Тёмная",
+    "toggle": "Переключить тему"
+  },
+  "toasts": {
+    "uploadSuccess": "Таблица успешно обработана",
+    "uploadFailed": "Ошибка загрузки",
+    "templateCreated": "Шаблон создан",
+    "templateUpdated": "Шаблон обновлён",
+    "templateDeleted": "Шаблон удалён",
+    "webhookCreated": "Webhook создан",
+    "webhookDeleted": "Webhook удалён",
+    "webhookTestSuccess": "Тестовый webhook отправлен",
+    "webhookTestFailed": "Не удалось отправить тестовый webhook",
+    "settingsSaved": "Настройки сохранены",
+    "settingsFailed": "Не удалось сохранить настройки",
+    "roleUpdated": "Роль обновлена",
+    "userUpdated": "Пользователь обновлён",
+    "userApproved": "Пользователь одобрен",
+    "userRejected": "Пользователь отклонён"
+  },
+  "settings": {
+    "title": "Настройки",
+    "subtitle": "Профиль, язык и внешний вид",
+    "profile": {
+      "title": "Профиль",
+      "name": "Имя",
+      "namePlaceholder": "Ваше имя",
+      "avatar": "Аватар",
+      "avatarPlaceholder": "https://example.com/avatar.png",
+      "avatarHint": "Загрузите изображение или вставьте ссылку на аватар",
+      "avatarUploadTab": "Загрузить файл",
+      "avatarUrlTab": "Вставить ссылку",
+      "avatarUploadButton": "Выбрать изображение",
+      "avatarUploadHint": "JPEG, PNG или WebP до 2 МБ",
+      "save": "Сохранить профиль"
+    },
+    "locale": {
+      "title": "Язык",
+      "description": "Язык интерфейса. Сохраняется в аккаунте."
+    },
+    "theme": {
+      "title": "Тема",
+      "description": "Переключение светлой и тёмной темы."
+    },
+    "accent": {
+      "title": "Акцентный цвет",
+      "description": "Глубокий тёплый акцент для кнопок и выделений.",
+      "stone": "Stone",
+      "amber": "Amber",
+      "orange": "Orange",
+      "rose": "Rose"
+    },
+    "saved": "Настройки сохранены",
+    "loadError": "Не удалось загрузить настройки",
+    "retry": "Повторить",
+    "assignees": {
+      "title": "Ответственные и Gmail",
+      "name": "Имя",
+      "email": "Gmail-адрес",
+      "add": "Добавить ответственного",
+      "empty": "Список ответственных пуст",
+      "loading": "Загрузка...",
+      "created": "Ответственный добавлен",
+      "createFailed": "Не удалось добавить",
+      "delete": "Удалить",
+      "deleteFailed": "Не удалось удалить",
+      "connectGmail": "Подключить Gmail",
+      "connectFailed": "Не удалось начать подключение Gmail",
+      "gmailConnected": "Gmail подключён",
+      "gmailNotConnected": "Gmail не подключён"
+    }
+  },
+  "auth": {
+    "login": "Вход",
+    "register": "Регистрация",
+    "email": "Email",
+    "password": "Пароль",
+    "username": "Имя пользователя",
+    "usernamePlaceholder": "Имя пользователя",
+    "createAccount": "Создать аккаунт",
+    "signInTitle": "Вход в TableFix",
+    "orUseEmail": "или используйте email",
+    "welcomeBack": "С возвращением!",
+    "welcomeBackDesc": "Войдите в аккаунт, чтобы продолжить работу с TableFix",
+    "helloFriend": "Привет!",
+    "helloFriendDesc": "Введите данные и начните работу с TableFix",
+    "switchToLogin": "ВОЙТИ",
+    "switchToRegister": "РЕГИСТРАЦИЯ",
+    "showPassword": "Показать пароль",
+    "hidePassword": "Скрыть пароль",
+    "loginButton": "Войти",
+    "registerButton": "Зарегистрироваться",
+    "noAccount": "Нет аккаунта?",
+    "hasAccount": "Уже есть аккаунт?",
+    "loginSuccess": "Вы успешно вошли",
+    "registerSuccess": "Аккаунт создан",
+    "invalidCredentials": "Неверный email или пароль",
+    "emailTaken": "Этот email уже зарегистрирован",
+    "alreadyApproved": "Админ одобрил этот email — войдите в систему",
+    "alreadyPending": "Регистрация уже ожидает согласования",
+    "emailBlocked": "Этот email заблокирован",
+    "pendingApproval": "Аккаунт ожидает согласования администратора",
+    "accountBlocked": "Этот аккаунт заблокирован",
+    "logout": "Выйти",
+    "pending": {
+      "title": "Ожидание согласования",
+      "description": "Вы на стадии согласования с админом. Аккаунт будет активирован после проверки.",
+      "wait": "Ожидайте. Чтобы ускорить процесс, напишите админу в Telegram.",
+      "contactAdmin": "Написать @samik_qwer",
+      "backToLogin": "Вернуться ко входу"
+    }
+  },
+  "validation": {
+    "required": "Обязательное поле",
+    "invalidEmail": "Введите корректный email",
+    "minLength": "Минимум 8 символов",
+    "invalidUrl": "Введите корректный URL"
+  },
+  "nav": {
+    "dashboard": "Главная",
+    "upload": "Загрузка",
+    "history": "История",
+    "templates": "Шаблоны",
+    "webhooks": "Webhooks",
+    "settings": "Настройки",
+    "onboarding": "Обучение",
+    "admin": "Админ",
+    "collapseMenu": "Свернуть меню",
+    "expandMenu": "Развернуть меню"
+  },
+  "dashboard": {
+    "welcome": "Добро пожаловать",
+    "subtitle": "Загружайте таблицы, валидируйте Gmail-адреса и распределяйте лиды",
+    "uploadAction": "Загрузить таблицу",
+    "historyAction": "История загрузок"
+  },
+  "upload": {
+    "title": "Загрузка таблицы",
+    "subtitle": "Загрузите CRM-выгрузку (.xlsx, .xls, .html) — система определит формат автоматически",
+    "fileSection": "Файл и ответственные",
+    "dropLabel": "Перетащите файл сюда или нажмите для выбора",
+    "dropHint": "Поддерживаются .xlsx, .xls (HTML), .html",
+    "invalidType": "Неподдерживаемый формат файла",
+    "analyzing": "Анализ формата таблицы...",
+    "pipelineTitle": "Этапы обработки",
+    "rows": "строк",
+    "assigneesLabel": "Ответственные",
+    "addAssignee": "Добавить",
+    "assigneePlaceholder": "Имя ответственного",
+    "assigneeEmailPlaceholder": "Gmail ответственного",
+    "process": "Обработать",
+    "processing": "Обработка...",
+    "status": {
+      "pending": "Задача в очереди...",
+      "processing": "Валидация email-адресов...",
+      "distributing": "Распределение лидов..."
+    },
+    "templateLabel": "Шаблон фильтрации",
+    "noTemplate": "Без шаблона (правила по умолчанию)",
+    "globalTemplate": "глобальный",
+    "formatWizard": {
+      "title": "Сопоставление колонок",
+      "detected": "Формат: {format}, строк: {rows}",
+      "idColumn": "Колонка ID",
+      "nameColumn": "Колонка имени",
+      "emailColumn": "Колонка email",
+      "extraColumns": "Дополнительные колонки",
+      "ignore": "Игнорировать",
+      "filter": "Фильтровать",
+      "typoFix": "Исправлять опечатки Gmail",
+      "yes": "Да",
+      "no": "Нет"
+    }
+  },
+  "templates": {
+    "title": "Шаблоны фильтрации",
+    "subtitle": "Сохраняйте и переиспользуйте настройки валидации",
+    "listTitle": "Ваши шаблоны",
+    "create": "Новый шаблон",
+    "createTitle": "Создать шаблон",
+    "editTitle": "Редактировать шаблон",
+    "edit": "Изменить",
+    "delete": "Удалить",
+    "empty": "Шаблонов пока нет",
+    "loadError": "Не удалось загрузить шаблоны",
+    "retry": "Повторить",
+    "globalBadge": "Глобальный",
+    "form": {
+      "name": "Название",
+      "namePlaceholder": "Мой пресет фильтрации",
+      "description": "Описание",
+      "descriptionPlaceholder": "Необязательное описание",
+      "steps": "Шаги валидации",
+      "junkPatterns": "Кастомные junk-паттерны",
+      "junkPatternsPlaceholder": "Один паттерн на строку",
+      "whitelist": "Whitelist доменов",
+      "blacklist": "Blacklist доменов",
+      "domainPlaceholder": "Один домен на строку",
+      "create": "Создать",
+      "save": "Сохранить",
+      "cancel": "Отмена"
+    },
+    "steps": {
+      "syntax": "Проверка синтаксиса",
+      "gmail_only": "Gmail / фильтр доменов",
+      "junk_pattern": "Детекция junk-паттернов",
+      "duplicate": "Удаление дубликатов",
+      "smtp": "MX + SMTP проверка"
+    }
+  },
+  "webhooks": {
+    "title": "Webhooks",
+    "subtitle": "HTTP-уведомления при завершении или ошибке задач",
+    "addTitle": "Добавить webhook",
+    "listTitle": "Настроенные webhooks",
+    "empty": "Webhooks не настроены",
+    "loadError": "Не удалось загрузить webhooks",
+    "retry": "Повторить",
+    "delete": "Удалить",
+    "test": "Тест",
+    "inactive": "Неактивен",
+    "form": {
+      "url": "URL webhook",
+      "events": "События",
+      "active": "Активен",
+      "add": "Добавить webhook"
+    },
+    "events": {
+      "task_completed": "Задача завершена",
+      "task_failed": "Задача с ошибкой"
+    },
+    "logs": {
+      "title": "История отправок",
+      "empty": "Отправок пока нет",
+      "event": "Событие",
+      "status": "Статус",
+      "attempt": "Попытка",
+      "time": "Время",
+      "noResponse": "Нет ответа"
+    }
+  },
+  "history": {
+    "title": "История загрузок",
+    "subtitle": "Список обработанных таблиц",
+    "listTitle": "Загруженные таблицы",
+    "empty": "Пока нет загруженных таблиц",
+    "loadError": "Не удалось загрузить историю",
+    "retry": "Повторить",
+    "download": "Скачать",
+    "analytics": "Аналитика",
+    "stats": "Всего: {total} · Валидных: {valid} · Удалено: {removed}",
+    "status": {
+      "pending": "В очереди",
+      "processing": "Обработка",
+      "completed": "Готово",
+      "failed": "Ошибка"
+    }
+  },
+  "analytics": {
+    "title": "Аналитика",
+    "download": "Скачать очищенную таблицу",
+    "openCampaign": "Рассылка",
+    "pipelineTitle": "Этапы обработки",
+    "loadError": "Не удалось загрузить аналитику",
+    "retry": "Повторить",
+    "backToHistory": "К истории",
+    "validRemovedChart": "Валидные vs удалённые",
+    "distributionChart": "Распределение по ответственным",
+    "removedTable": "Удалённые строки",
+    "stats": {
+      "total": "Всего строк",
+      "valid": "Валидных",
+      "removed": "Удалено",
+      "duplicates": "Дублей"
+    },
+    "table": {
+      "name": "ФИО",
+      "email": "Почта",
+      "reason": "Причина",
+      "empty": "Удалённых строк нет"
+    },
+    "reasons": {
+      "junk_pattern": "Мусорный паттерн",
+      "non_gmail": "Не Gmail",
+      "duplicate": "Дубликат",
+      "invalid_syntax": "Неверный синтаксис",
+      "smtp_failed": "SMTP ошибка"
+    }
+  },
+  "admin": {
+    "nav": {
+      "overview": "Обзор",
+      "users": "Пользователи",
+      "analytics": "Аналитика",
+      "templates": "Шаблоны",
+      "settings": "Настройки",
+      "logs": "Логи",
+      "backToApp": "В приложение",
+      "expandMenu": "Развернуть меню",
+      "collapseMenu": "Свернуть меню"
+    },
+    "overview": {
+      "title": "Обзор админки",
+      "subtitle": "Активность пользователей и регистрации",
+      "loadError": "Не удалось загрузить обзор",
+      "retry": "Повторить",
+      "empty": "Пока нет данных о регистрациях",
+      "signupChartTitle": "Регистрации по дням (30 дней)",
+      "signupLabel": "Регистрации",
+      "stats": {
+        "totalUsers": "Всего пользователей",
+        "activeUsers": "Активны (7 дней)",
+        "pendingUsers": "Ожидают согласования",
+        "newUsers": "Новые (30 дней)"
+      }
+    },
+    "users": {
+      "title": "Пользователи",
+      "subtitle": "Управление аккаунтами, ролями и доступом",
+      "listTitle": "Все пользователи",
+      "tabPending": "Ожидают согласования",
+      "tabAll": "Все пользователи",
+      "tabBlocked": "Заблокированные",
+      "loadError": "Не удалось загрузить пользователей",
+      "retry": "Повторить",
+      "searchPlaceholder": "Поиск по email или имени",
+      "email": "Email",
+      "name": "Имя",
+      "password": "Пароль",
+      "role": "Роль",
+      "tasks": "Таблицы",
+      "lastLogin": "Последний вход",
+      "status": "Статус",
+      "actions": "Действия",
+      "never": "Никогда",
+      "blocked": "Заблокирован",
+      "active": "Активен",
+      "statusPending": "Ожидает",
+      "statusActive": "Активен",
+      "statusBlocked": "Заблокирован",
+      "approve": "Одобрить",
+      "reject": "Отклонить",
+      "pendingReminder": "{count} пользователь(ей) ожидает согласования",
+      "makeAdmin": "Сделать админом",
+      "makeUser": "Сделать user",
+      "block": "Заблокировать",
+      "unblock": "Разблокировать",
+      "roles": {
+        "user": "User",
+        "admin": "Admin"
+      }
+    },
+    "analytics": {
+      "title": "Глобальная аналитика",
+      "subtitle": "Статистика обработки по всей платформе",
+      "loadError": "Не удалось загрузить аналитику",
+      "retry": "Повторить",
+      "empty": "Нет данных за выбранный период",
+      "chartTitle": "Динамика обработки (30 дней)",
+      "chartSubtitle": "Таблицы, очищенные лиды и удалённый мусор по дням",
+      "stats": {
+        "tables": "Таблиц обработано",
+        "leads": "Лидов очищено",
+        "junkRate": "Процент мусора"
+      },
+      "chart": {
+        "tables": "Таблицы",
+        "leads": "Лиды",
+        "removed": "Удалено",
+        "peakDay": "Пик по лидам",
+        "avgLeads": "Среднее лидов/день",
+        "avgTables": "Среднее таблиц/день",
+        "totalRemoved": "Удалено за период"
+      }
+    },
+    "templates": {
+      "title": "Глобальные шаблоны",
+      "subtitle": "Пресеты фильтрации для всех пользователей",
+      "create": "Новый глобальный шаблон",
+      "createTitle": "Создать глобальный шаблон",
+      "editTitle": "Редактировать глобальный шаблон",
+      "listTitle": "Глобальные шаблоны",
+      "loadError": "Не удалось загрузить шаблоны",
+      "retry": "Повторить"
+    },
+    "settings": {
+      "title": "Настройки валидации",
+      "subtitle": "Глобальная конфигурация проверки email",
+      "formTitle": "Глобальные настройки",
+      "loadError": "Не удалось загрузить настройки",
+      "retry": "Повторить",
+      "smtpEnabled": "Включить SMTP-проверку",
+      "junkWords": "Глобальные junk-паттерны",
+      "save": "Сохранить настройки"
+    },
+    "logs": {
+      "title": "Системные логи",
+      "subtitle": "События авторизации и ошибки обработки",
+      "listTitle": "Записи логов",
+      "loadError": "Не удалось загрузить логи",
+      "retry": "Повторить",
+      "typeFilter": "Тип лога",
+      "allTypes": "Все типы",
+      "dateFrom": "Дата от",
+      "dateTo": "Дата до",
+      "type": "Тип",
+      "level": "Уровень",
+      "message": "Сообщение",
+      "time": "Время",
+      "types": {
+        "auth": "Auth",
+        "processing": "Processing"
+      }
+    }
+  },
+  "pipeline": {
+    "format_review": "Проверка формата",
+    "validating": "Валидация email",
+    "distributing": "Распределение",
+    "ready": "Готово к рассылке",
+    "drafting": "Создание черновика",
+    "sending": "Отправка",
+    "sent": "Завершено",
+    "partial_failure": "Частичная ошибка"
+  },
+  "campaign": {
+    "title": "Рассылка",
+    "loading": "Загрузка задачи...",
+    "pipelineTitle": "Статус обработки",
+    "stats": "Валидных: {valid}, удалено: {removed}",
+    "download": "Скачать файл",
+    "analytics": "Аналитика",
+    "mailingTitle": "Настройка рассылки Gmail",
+    "mode": "Режим рассылки",
+    "modePerAssignee": "Каждый отвечает за своих (BCC)",
+    "modeSingleSender": "Один отправитель (BCC пакетами)",
+    "sender": "Отправитель",
+    "selectSender": "Выберите отправителя",
+    "template": "Шаблон письма",
+    "noTemplate": "Без шаблона",
+    "subject": "Тема",
+    "body": "Текст письма",
+    "sending": "Отправка...",
+    "createCampaign": "Создать кампанию",
+    "created": "Кампания создана",
+    "createFailed": "Не удалось создать кампанию",
+    "saveDraft": "Сохранить черновик в Gmail",
+    "draftCreated": "Черновик создан в Gmail",
+    "draftFailed": "Не удалось создать черновик",
+    "send": "Отправить рассылку",
+    "sendStarted": "Рассылка запущена",
+    "sendFailed": "Не удалось запустить рассылку",
+    "campaignStatus": "Статус: {status}",
+    "sendStats": "Отправлено: {sent}, ошибок: {failed}"
+  },
+  "onboarding": {
+    "title": "Обучение платформе",
+    "subtitle": "Пошаговый гайд по всем функциям",
+    "openPage": "Открыть страницу",
+    "markComplete": "Отметить раздел пройденным",
+    "finish": "Завершить обучение",
+    "prompt": {
+      "title": "Пройдите обучение",
+      "description": "Ваш аккаунт одобрен. Пройдите гайд, чтобы освоить все возможности TableFix.",
+      "cta": "Начать обучение"
+    },
+    "sections": {
+      "welcome": {
+        "title": "Добро пожаловать",
+        "body": "TableFix очищает таблицы Gmail-лидов, удаляет мусор и распределяет строки между командой.",
+        "steps": ["Используйте боковое меню для навигации", "Загружайте .xlsx на странице Загрузка", "Следите за прогрессом в Истории"]
+      },
+      "upload": {
+        "title": "Загрузка",
+        "body": "Загрузите таблицу с колонками ID, ФИО и Почта. После обработки укажите ответственных.",
+        "steps": ["Перетащите .xlsx файл", "Дождитесь завершения валидации", "Введите имена ответственных и распределите"]
+      },
+      "history": {
+        "title": "История",
+        "body": "Просматривайте прошлые загрузки, статусы и скачивайте очищенные файлы.",
+        "steps": ["Откройте Историю в меню", "Фильтруйте по статусу", "Скачивайте готовые результаты"]
+      },
+      "analytics": {
+        "title": "Аналитика",
+        "body": "Смотрите валидные и удалённые лиды, распределение по ответственным.",
+        "steps": ["Откройте завершённую задачу из Истории", "Изучите графики и причины удаления", "Используйте данные для улучшения качества лидов"]
+      },
+      "templates": {
+        "title": "Шаблоны",
+        "body": "Сохраняйте пресеты фильтрации для повторного использования.",
+        "steps": ["Создайте шаблон с junk-паттернами", "Выберите его при загрузке", "Редактируйте или удаляйте шаблоны в любое время"]
+      },
+      "webhooks": {
+        "title": "Webhooks",
+        "body": "Получайте HTTP-уведомления при завершении или ошибке задач.",
+        "steps": ["Добавьте URL endpoint", "Выберите события", "Проверьте доставку на странице webhooks"]
+      },
+      "settings": {
+        "title": "Настройки",
+        "body": "Управляйте профилем, аватаром, языком, темой и акцентным цветом.",
+        "steps": ["Обновите отображаемое имя", "Загрузите аватар или вставьте ссылку", "Переключите язык и оформление"]
+      },
+      "admin": {
+        "title": "Админ-панель",
+        "body": "Одобряйте пользователей, смотрите аналитику и управляйте глобальными настройками.",
+        "steps": ["Проверяйте ожидающие регистрации", "Одобряйте или отклоняйте пользователей", "Следите за активностью платформы"]
+      }
+    }
+  }
+}

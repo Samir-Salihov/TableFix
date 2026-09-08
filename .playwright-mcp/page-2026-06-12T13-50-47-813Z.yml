@@ -1,0 +1,71 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - complementary [ref=e4]:
+        - generic [ref=e6]: TableFix
+        - navigation [ref=e7]:
+          - link "Главная" [ref=e8] [cursor=pointer]:
+            - /url: /ru
+            - img [ref=e9]
+            - text: Главная
+          - link "Загрузка" [ref=e14] [cursor=pointer]:
+            - /url: /ru/upload
+            - img [ref=e15]
+            - text: Загрузка
+          - link "История" [ref=e18] [cursor=pointer]:
+            - /url: /ru/history
+            - img [ref=e19]
+            - text: История
+          - link "Шаблоны" [ref=e23] [cursor=pointer]:
+            - /url: /ru/templates
+            - img [ref=e24]
+            - text: Шаблоны
+          - link "Webhooks" [ref=e28] [cursor=pointer]:
+            - /url: /ru/webhooks
+            - img [ref=e29]
+            - text: Webhooks
+          - link "Настройки" [ref=e33] [cursor=pointer]:
+            - /url: /ru/settings
+            - img [ref=e34]
+            - text: Настройки
+      - generic [ref=e37]:
+        - banner [ref=e38]:
+          - generic [ref=e39]:
+            - generic [ref=e40]:
+              - button "ru" [ref=e41]
+              - button "en" [ref=e42]
+            - generic [ref=e44]:
+              - button "Stone" [ref=e45]
+              - button "Amber" [ref=e46]
+              - button "Orange" [ref=e47]
+              - button "Rose" [ref=e48]
+            - button "Переключить тему" [ref=e49]:
+              - img
+              - generic [ref=e50]: Переключить тему
+            - button "E2 e2e@test.com" [ref=e51]:
+              - generic [ref=e53]: E2
+              - generic [ref=e54]: e2e@test.com
+        - main [ref=e55]:
+          - generic [ref=e56]:
+            - generic [ref=e57]:
+              - heading "Загрузка таблицы" [level=1] [ref=e58]
+              - paragraph [ref=e59]: Загрузите .xlsx с колонками ID, ФИО, Почта
+            - generic [ref=e60]:
+              - generic [ref=e62]: Файл и ответственные
+              - generic [ref=e63]:
+                - button "Перетащите .xlsx сюда или нажмите для выбора Только формат .xlsx" [ref=e64] [cursor=pointer]:
+                  - img [ref=e65]
+                  - generic [ref=e68]:
+                    - paragraph [ref=e69]: Перетащите .xlsx сюда или нажмите для выбора
+                    - paragraph [ref=e70]: Только формат .xlsx
+                - generic [ref=e72]:
+                  - generic [ref=e73]: Ответственные
+                  - textbox "Имя ответственного" [ref=e76]
+                  - button "Добавить" [ref=e77]:
+                    - img
+                    - text: Добавить
+                - button "Обработать" [disabled]
+    - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e83] [cursor=pointer]:
+    - img [ref=e84]
+  - alert [ref=e87]

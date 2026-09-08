@@ -1,0 +1,103 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - complementary [ref=e4]:
+        - generic [ref=e6]: TableFix
+        - navigation [ref=e7]:
+          - link "Главная" [ref=e8] [cursor=pointer]:
+            - /url: /ru
+            - img [ref=e9]
+            - text: Главная
+          - link "Загрузка" [ref=e14] [cursor=pointer]:
+            - /url: /ru/upload
+            - img [ref=e15]
+            - text: Загрузка
+          - link "История" [ref=e18] [cursor=pointer]:
+            - /url: /ru/history
+            - img [ref=e19]
+            - text: История
+          - link "Шаблоны" [ref=e23] [cursor=pointer]:
+            - /url: /ru/templates
+            - img [ref=e24]
+            - text: Шаблоны
+          - link "Webhooks" [ref=e28] [cursor=pointer]:
+            - /url: /ru/webhooks
+            - img [ref=e29]
+            - text: Webhooks
+          - link "Настройки" [ref=e33] [cursor=pointer]:
+            - /url: /ru/settings
+            - img [ref=e34]
+            - text: Настройки
+      - generic [ref=e37]:
+        - banner [ref=e38]:
+          - generic [ref=e39]:
+            - generic [ref=e40]:
+              - button "ru" [ref=e41]
+              - button "en" [ref=e42]
+            - generic [ref=e44]:
+              - button "Stone" [ref=e45]
+              - button "Amber" [ref=e46]
+              - button "Orange" [ref=e47]
+              - button "Rose" [ref=e48]
+            - button "Переключить тему" [ref=e49]:
+              - img
+              - generic [ref=e50]: Переключить тему
+            - button "E2 e2e@test.com" [ref=e51]:
+              - generic [ref=e53]: E2
+              - generic [ref=e54]: e2e@test.com
+        - main [ref=e55]:
+          - generic [ref=e56]:
+            - generic [ref=e57]:
+              - heading "Настройки" [level=1] [ref=e58]
+              - paragraph [ref=e59]: Профиль, язык и внешний вид
+            - generic [ref=e60]:
+              - generic [ref=e62]: Профиль
+              - generic [ref=e64]:
+                - generic [ref=e65]:
+                  - generic [ref=e67]: E2
+                  - generic [ref=e68]:
+                    - paragraph [ref=e69]: e2e@test.com
+                    - paragraph [ref=e70]: Вставьте ссылку на изображение аватара
+                - generic [ref=e71]:
+                  - generic [ref=e72]: Имя
+                  - textbox "Имя" [ref=e73]:
+                    - /placeholder: Ваше имя
+                    - text: e2e
+                - generic [ref=e74]:
+                  - generic [ref=e75]: URL аватара
+                  - textbox "URL аватара" [ref=e76]:
+                    - /placeholder: https://example.com/avatar.png
+                - button "Сохранить профиль" [ref=e77]
+            - generic [ref=e78]:
+              - generic [ref=e80]: Язык
+              - generic [ref=e82]:
+                - paragraph [ref=e83]: Язык интерфейса. Сохраняется в аккаунте.
+                - generic [ref=e84]:
+                  - button "ru" [ref=e85]
+                  - button "en" [ref=e86]
+            - generic [ref=e87]:
+              - generic [ref=e89]: Тема
+              - generic [ref=e91]:
+                - paragraph [ref=e92]: Переключение светлой и тёмной темы.
+                - generic [ref=e93]:
+                  - button "Светлая" [ref=e94]:
+                    - img
+                    - text: Светлая
+                  - button "Тёмная" [ref=e95]:
+                    - img
+                    - text: Тёмная
+            - generic [ref=e96]:
+              - generic [ref=e98]: Акцентный цвет
+              - generic [ref=e100]:
+                - paragraph [ref=e101]: Тёплый акцент для кнопок и выделений.
+                - generic [ref=e102]:
+                  - paragraph [ref=e103]: Акцентный цвет
+                  - generic [ref=e104]:
+                    - button "Stone" [ref=e105]
+                    - button "Amber" [ref=e106]
+                    - button "Orange" [ref=e107]
+                    - button "Rose" [ref=e108]
+    - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=e114] [cursor=pointer]:
+    - img [ref=e115]
+  - alert [ref=e118]

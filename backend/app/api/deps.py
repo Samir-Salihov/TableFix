@@ -9,7 +9,7 @@ from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.core.database import async_session_maker
 from app.core.security import decode_access_token, decode_access_token_ignore_expiry
-from app.models.user import User, UserRole
+from app.models.user import ApprovalStatus, User, UserRole
 from app.services.auth_service import get_user_by_id
 
 oauth2_scheme = OAuth2PasswordBearer(tokenUrl="/api/v1/auth/login")
@@ -40,10 +40,25 @@ async def get_current_user(
     if user is None:
         raise credentials_error
 
-    if user.is_blocked:
+    if user.is_blocked or user.approval_status == ApprovalStatus.REJECTED:
         raise HTTPException(
             status_code=status.HTTP_403_FORBIDDEN,
             detail={"detail": "User account is blocked", "code": "USER_BLOCKED"},
+        )
+
+    if user.approval_status == ApprovalStatus.PENDING:
+        raise HTTPException(
+            status_code=status.HTTP_403_FORBIDDEN,
+            detail={
+                "detail": "Account is pending admin approval",
+                "code": "USER_PENDING_APPROVAL",
+            },
+        )
+
+    if user.approval_status != ApprovalStatus.APPROVED:
+        raise HTTPException(
+            status_code=status.HTTP_403_FORBIDDEN,
+            detail={"detail": "User account is not approved", "code": "USER_NOT_APPROVED"},
         )
 
     return user
@@ -69,10 +84,25 @@ async def get_current_user_for_refresh(
     if user is None:
         raise credentials_error
 
-    if user.is_blocked:
+    if user.is_blocked or user.approval_status == ApprovalStatus.REJECTED:
         raise HTTPException(
             status_code=status.HTTP_403_FORBIDDEN,
             detail={"detail": "User account is blocked", "code": "USER_BLOCKED"},
+        )
+
+    if user.approval_status == ApprovalStatus.PENDING:
+        raise HTTPException(
+            status_code=status.HTTP_403_FORBIDDEN,
+            detail={
+                "detail": "Account is pending admin approval",
+                "code": "USER_PENDING_APPROVAL",
+            },
+        )
+
+    if user.approval_status != ApprovalStatus.APPROVED:
+        raise HTTPException(
+            status_code=status.HTTP_403_FORBIDDEN,
+            detail={"detail": "User account is not approved", "code": "USER_NOT_APPROVED"},
         )
 
     return user

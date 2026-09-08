@@ -1,0 +1,73 @@
+- generic [active] [ref=e1]:
+  - button "Open Next.js Dev Tools" [ref=e114] [cursor=pointer]:
+    - img [ref=e115]
+  - alert [ref=e118]
+  - generic [ref=e119]:
+    - generic [ref=e154]:
+      - banner [ref=e155]:
+        - generic [ref=e226]:
+          - button "Open menu" [ref=e228]:
+            - img
+          - generic [ref=e229]: TableFix
+        - generic [ref=e156]:
+          - generic [ref=e157]:
+            - button "ru" [ref=e158]
+            - button "en" [ref=e159]
+          - button "Toggle theme" [ref=e166]:
+            - img
+            - generic [ref=e167]: Toggle theme
+          - button "E2" [ref=e230]:
+            - generic [ref=e170]: E2
+      - main [ref=e172]:
+        - generic [ref=e173]:
+          - generic [ref=e174]:
+            - heading "Settings" [level=1] [ref=e175]
+            - paragraph [ref=e176]: Manage your profile, language, and appearance
+          - generic [ref=e177]:
+            - generic [ref=e179]: Profile
+            - generic [ref=e181]:
+              - generic [ref=e182]:
+                - generic [ref=e184]: E2
+                - generic [ref=e185]:
+                  - paragraph [ref=e186]: e2e@test.com
+                  - paragraph [ref=e187]: Paste a link to your avatar image
+              - generic [ref=e188]:
+                - generic [ref=e189]: Display name
+                - textbox "Display name" [ref=e190]:
+                  - /placeholder: Your name
+                  - text: e2e
+              - generic [ref=e191]:
+                - generic [ref=e192]: Avatar URL
+                - textbox "Avatar URL" [ref=e193]:
+                  - /placeholder: https://example.com/avatar.png
+              - button "Save profile" [ref=e194]
+          - generic [ref=e195]:
+            - generic [ref=e197]: Language
+            - generic [ref=e199]:
+              - paragraph [ref=e200]: Interface language. Saved to your account.
+              - generic [ref=e201]:
+                - button "ru" [ref=e202]
+                - button "en" [ref=e203]
+          - generic [ref=e204]:
+            - generic [ref=e206]: Theme
+            - generic [ref=e208]:
+              - paragraph [ref=e209]: Switch between light and dark mode.
+              - generic [ref=e210]:
+                - button "Light" [ref=e211]:
+                  - img
+                  - text: Light
+                - button "Dark" [ref=e212]:
+                  - img
+                  - text: Dark
+          - generic [ref=e213]:
+            - generic [ref=e215]: Accent color
+            - generic [ref=e217]:
+              - paragraph [ref=e218]: Choose a warm accent for buttons and highlights.
+              - generic [ref=e219]:
+                - paragraph [ref=e220]: Accent color
+                - generic [ref=e221]:
+                  - button "Stone" [ref=e222]
+                  - button "Amber" [ref=e223]
+                  - button "Orange" [ref=e224]
+                  - button "Rose" [ref=e225]
+    - region "Notifications alt+T"

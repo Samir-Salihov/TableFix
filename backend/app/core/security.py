@@ -1,9 +1,34 @@
+import base64
+import hashlib
 from datetime import UTC, datetime, timedelta
 
 import bcrypt
+from cryptography.fernet import Fernet
 from jose import JWTError, jwt
 
 from app.core.config import settings
+
+
+def _fernet() -> Fernet:
+    digest = hashlib.sha256(settings.SECRET_KEY.encode("utf-8")).digest()
+    key = base64.urlsafe_b64encode(digest)
+    return Fernet(key)
+
+
+def encrypt_registration_password(password: str) -> str:
+    return _fernet().encrypt(password.encode("utf-8")).decode("utf-8")
+
+
+def decrypt_registration_password(encrypted: str) -> str:
+    return _fernet().decrypt(encrypted.encode("utf-8")).decode("utf-8")
+
+
+def encrypt_secret(value: str) -> str:
+    return _fernet().encrypt(value.encode("utf-8")).decode("utf-8")
+
+
+def decrypt_secret(encrypted: str) -> str:
+    return _fernet().decrypt(encrypted.encode("utf-8")).decode("utf-8")
 
 
 def hash_password(password: str) -> str:

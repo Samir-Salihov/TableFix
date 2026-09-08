@@ -1,0 +1,904 @@
+[   10132ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[   10178ms] [LOG] [HMR] connected @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[  324517ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[  324575ms] [LOG] [Fast Refresh] done in 130ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[  420892ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[  420927ms] [LOG] [HMR] connected @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[  454596ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[  454624ms] [LOG] [Fast Refresh] done in 92ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[  572222ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[  572251ms] [LOG] [Fast Refresh] done in 88ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[  711038ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[  711074ms] [LOG] [Fast Refresh] done in 52ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[  712205ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[  712235ms] [LOG] [Fast Refresh] done in 39ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[  712786ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[  712815ms] [LOG] [Fast Refresh] done in 29ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[ 1263694ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[ 1263747ms] [LOG] [Fast Refresh] done in 132ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[ 1263913ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[ 1263941ms] [LOG] [Fast Refresh] done in 33ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[ 1284727ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[ 1284755ms] [LOG] [Fast Refresh] done in 89ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[ 1289849ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[ 1289875ms] [LOG] [Fast Refresh] done in 89ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[ 1395844ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[ 1395869ms] [LOG] [Fast Refresh] done in 60ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[ 1397519ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[ 1397548ms] [LOG] [Fast Refresh] done in 40ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[ 1398298ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[ 1398324ms] [LOG] [Fast Refresh] done in 35ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[ 1398957ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[ 1398985ms] [LOG] [Fast Refresh] done in 37ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[ 1399791ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[ 1399811ms] [LOG] [Fast Refresh] done in 43ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[ 1400223ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[ 1400251ms] [LOG] [Fast Refresh] done in 32ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[ 1438316ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[ 1438341ms] [LOG] [Fast Refresh] done in 57ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[ 1439832ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[ 1439861ms] [LOG] [Fast Refresh] done in 41ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[ 1440389ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[ 1440418ms] [LOG] [Fast Refresh] done in 33ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[ 1441315ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[ 1441345ms] [LOG] [Fast Refresh] done in 33ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[ 1442310ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[ 1442340ms] [LOG] [Fast Refresh] done in 31ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[ 1445524ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[ 1445547ms] [LOG] [Fast Refresh] done in 37ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[ 1446384ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[ 1446408ms] [LOG] [Fast Refresh] done in 40ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[ 1743774ms] [LOG] [HMR] connected @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[11739392ms] [LOG] [HMR] connected @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[11902797ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[11902889ms] [LOG] [Fast Refresh] done in 173ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[11903036ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[11903063ms] [LOG] [Fast Refresh] done in 30ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[11904209ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[11904238ms] [LOG] [Fast Refresh] done in 30ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[11905767ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[11905797ms] [LOG] [Fast Refresh] done in 21ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[11906205ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[11906233ms] [LOG] [Fast Refresh] done in 25ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[11916882ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[11916909ms] [LOG] [Fast Refresh] done in 47ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[11918069ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[11918094ms] [ERROR] ./src/components/EmployeeCard.tsx:36:16
+Expected ';', '}' or <eof>
+  34 |       </button>
+  35 |
+> 36 |       <section className={styles.content}>
+     |                ^^^^^^^^^
+  37 |         <h2 className={styles.title}>{employee.name}</h2>
+  38 |         <div className={styles.description}>
+  39 |           <span className={styles.position}>{employee.position}</span>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./src/components/EmployeeCard.tsx [Client Component Browser]
+    ./src/components/Hero.tsx [Client Component Browser]
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/EmployeeCard.tsx [Client Component SSR]
+    ./src/components/Hero.tsx [Client Component SSR]
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component] @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:3318
+[11918141ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3002/?_rsc=q3mOO9BClNZHexY7:0
+[11918153ms] [ERROR] ./src/components/EmployeeCard.tsx:36:16
+Expected ';', '}' or <eof>
+  34 |       </button>
+  35 |
+> 36 |       <section className={styles.content}>
+     |                ^^^^^^^^^
+  37 |         <h2 className={styles.title}>{employee.name}</h2>
+  38 |         <div className={styles.description}>
+  39 |           <span className={styles.position}>{employee.position}</span>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./src/components/EmployeeCard.tsx [Client Component Browser]
+    ./src/components/Hero.tsx [Client Component Browser]
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/EmployeeCard.tsx [Client Component SSR]
+    ./src/components/Hero.tsx [Client Component SSR]
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component] @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:3318
+[11918235ms] [ERROR] ./src/components/EmployeeCard.tsx:36:16
+Expected ';', '}' or <eof>
+  34 |       </button>
+  35 |
+> 36 |       <section className={styles.content}>
+     |                ^^^^^^^^^
+  37 |         <h2 className={styles.title}>{employee.name}</h2>
+  38 |         <div className={styles.description}>
+  39 |           <span className={styles.position}>{employee.position}</span>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./src/components/EmployeeCard.tsx [Client Component Browser]
+    ./src/components/Hero.tsx [Client Component Browser]
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/EmployeeCard.tsx [Client Component SSR]
+    ./src/components/Hero.tsx [Client Component SSR]
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component] @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:3318
+[11918262ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3002/:0
+[11918343ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3002/_next/static/chunks/node_modules_react-dom_0kla17-._.js:15305
+[11918394ms] Error: ./src/components/EmployeeCard.tsx:36:16
+Expected ';', '}' or <eof>
+  34 |       </button>
+  35 |
+> 36 |       <section className={styles.content}>
+     |                ^^^^^^^^^
+  37 |         <h2 className={styles.title}>{employee.name}</h2>
+  38 |         <div className={styles.description}>
+  39 |           <span className={styles.position}>{employee.position}</span>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./src/components/EmployeeCard.tsx [Client Component Browser]
+    ./src/components/Hero.tsx [Client Component Browser]
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/EmployeeCard.tsx [Client Component SSR]
+    ./src/components/Hero.tsx [Client Component SSR]
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+
+    at <unknown> (Error: ./src/components/EmployeeCard.tsx:36:16)
+    at Object.getCompilationErrors (file:///Users/samir/Desktop/Project/Closer/closure/node_modules/next/dist/server/dev/hot-reloader-turbopack.js:1186:59)
+    at DevBundlerService.getCompilationError (file:///Users/samir/Desktop/Project/Closer/closure/node_modules/next/dist/server/lib/dev-bundler-service.js:44:55)
+    at DevServer.getCompilationError (file:///Users/samir/Desktop/Project/Closer/closure/node_modules/next/dist/server/dev/next-dev-server.js:720:42)
+    at DevServer.findPageComponents (file:///Users/samir/Desktop/Project/Closer/closure/node_modules/next/dist/server/dev/next-dev-server.js:690:43)
+    at async DevServer.renderErrorToResponseImpl (file:///Users/samir/Desktop/Project/Closer/closure/node_modules/next/dist/server/base-server.js:1753:26)
+[11918378ms] [LOG] [HMR] connected @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1gdrd03._.js:1226
+[11918382ms] [ERROR] ./src/components/EmployeeCard.tsx:36:16
+Expected ';', '}' or <eof>
+  34 |       </button>
+  35 |
+> 36 |       <section className={styles.content}>
+     |                ^^^^^^^^^
+  37 |         <h2 className={styles.title}>{employee.name}</h2>
+  38 |         <div className={styles.description}>
+  39 |           <span className={styles.position}>{employee.position}</span>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./src/components/EmployeeCard.tsx [Client Component Browser]
+    ./src/components/Hero.tsx [Client Component Browser]
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/EmployeeCard.tsx [Client Component SSR]
+    ./src/components/Hero.tsx [Client Component SSR]
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component] @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1gdrd03._.js:1945
+[11918420ms] [ERROR] ./src/components/EmployeeCard.tsx:36:16
+Expected ';', '}' or <eof>
+  34 |       </button>
+  35 |
+> 36 |       <section className={styles.content}>
+     |                ^^^^^^^^^
+  37 |         <h2 className={styles.title}>{employee.name}</h2>
+  38 |         <div className={styles.description}>
+  39 |           <span className={styles.position}>{employee.position}</span>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./src/components/EmployeeCard.tsx [Client Component Browser]
+    ./src/components/Hero.tsx [Client Component Browser]
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/EmployeeCard.tsx [Client Component SSR]
+    ./src/components/Hero.tsx [Client Component SSR]
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component] @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1gdrd03._.js:1945
+[11918489ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1gdrd03._.js:1226
+[11918720ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1gdrd03._.js:1226
+[11918755ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3002/:0
+[11918774ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3002/_next/static/chunks/node_modules_react-dom_0kla17-._.js:15305
+[11918785ms] Error: ./src/components/EmployeeCard.tsx:34:7
+Expression expected
+  32 |       </button>
+  33 |
+> 34 |       <section className={styles.content}>
+     |       ^
+  35 |         <h2 className={styles.title}>{employee.name}</h2>
+  36 |         <div className={styles.description}>
+  37 |           <span className={styles.position}>{employee.position}</span>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./src/components/EmployeeCard.tsx [Client Component Browser]
+    ./src/components/Hero.tsx [Client Component Browser]
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/EmployeeCard.tsx [Client Component SSR]
+    ./src/components/Hero.tsx [Client Component SSR]
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+
+    at <unknown> (Error: ./src/components/EmployeeCard.tsx:34:7)
+    at Object.getCompilationErrors (file:///Users/samir/Desktop/Project/Closer/closure/node_modules/next/dist/server/dev/hot-reloader-turbopack.js:1186:59)
+    at DevBundlerService.getCompilationError (file:///Users/samir/Desktop/Project/Closer/closure/node_modules/next/dist/server/lib/dev-bundler-service.js:44:55)
+    at DevServer.getCompilationError (file:///Users/samir/Desktop/Project/Closer/closure/node_modules/next/dist/server/dev/next-dev-server.js:720:42)
+    at DevServer.findPageComponents (file:///Users/samir/Desktop/Project/Closer/closure/node_modules/next/dist/server/dev/next-dev-server.js:690:43)
+    at async DevServer.renderErrorToResponseImpl (file:///Users/samir/Desktop/Project/Closer/closure/node_modules/next/dist/server/base-server.js:1753:26)
+[11918783ms] [LOG] [HMR] connected @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1gdrd03._.js:1226
+[11918790ms] [ERROR] ./src/components/EmployeeCard.tsx:34:7
+Expression expected
+  32 |       </button>
+  33 |
+> 34 |       <section className={styles.content}>
+     |       ^
+  35 |         <h2 className={styles.title}>{employee.name}</h2>
+  36 |         <div className={styles.description}>
+  37 |           <span className={styles.position}>{employee.position}</span>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./src/components/EmployeeCard.tsx [Client Component Browser]
+    ./src/components/Hero.tsx [Client Component Browser]
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/EmployeeCard.tsx [Client Component SSR]
+    ./src/components/Hero.tsx [Client Component SSR]
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component] @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1gdrd03._.js:1945
+[11918790ms] [ERROR] ./src/components/EmployeeCard.tsx:24:7
+Unexpected token. Did you mean `{'>'}` or `&gt;`?
+  22 |         onClick={() => onSelect(employee.id)}
+  23 |         aria-label={`Открыть цели — ${employee.fullName}`}
+> 24 |       >
+     |       ^
+  25 |         {/* eslint-disable-next-line @next/next/no-img-element */}
+  26 |         <img
+  27 |           src={employee.photo}
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./src/components/EmployeeCard.tsx [Client Component Browser]
+    ./src/components/Hero.tsx [Client Component Browser]
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/EmployeeCard.tsx [Client Component SSR]
+    ./src/components/Hero.tsx [Client Component SSR]
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component] @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1gdrd03._.js:1945
+[11918820ms] [ERROR] ./src/components/EmployeeCard.tsx:34:7
+Expression expected
+  32 |       </button>
+  33 |
+> 34 |       <section className={styles.content}>
+     |       ^
+  35 |         <h2 className={styles.title}>{employee.name}</h2>
+  36 |         <div className={styles.description}>
+  37 |           <span className={styles.position}>{employee.position}</span>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./src/components/EmployeeCard.tsx [Client Component Browser]
+    ./src/components/Hero.tsx [Client Component Browser]
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/EmployeeCard.tsx [Client Component SSR]
+    ./src/components/Hero.tsx [Client Component SSR]
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component] @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1gdrd03._.js:1945
+[11918820ms] [ERROR] ./src/components/EmployeeCard.tsx:24:7
+Unexpected token. Did you mean `{'>'}` or `&gt;`?
+  22 |         onClick={() => onSelect(employee.id)}
+  23 |         aria-label={`Открыть цели — ${employee.fullName}`}
+> 24 |       >
+     |       ^
+  25 |         {/* eslint-disable-next-line @next/next/no-img-element */}
+  26 |         <img
+  27 |           src={employee.photo}
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./src/components/EmployeeCard.tsx [Client Component Browser]
+    ./src/components/Hero.tsx [Client Component Browser]
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/EmployeeCard.tsx [Client Component SSR]
+    ./src/components/Hero.tsx [Client Component SSR]
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component] @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1gdrd03._.js:1945
+[11918890ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1gdrd03._.js:1226
+[11927586ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1gdrd03._.js:1226
+[11927671ms] [LOG] [Fast Refresh] done in 40ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1gdrd03._.js:1226
+[11927958ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[11927976ms] [LOG] [HMR] connected @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[11928297ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[11928326ms] [LOG] [Fast Refresh] done in 46ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[11929087ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[11929116ms] [LOG] [Fast Refresh] done in 24ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[11936323ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[11936351ms] [LOG] [Fast Refresh] done in 44ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[11936826ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[11936854ms] [LOG] [Fast Refresh] done in 24ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[11937381ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[11937409ms] [LOG] [Fast Refresh] done in 22ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[11938115ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[11938143ms] [LOG] [Fast Refresh] done in 24ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[11938960ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[11938988ms] [LOG] [Fast Refresh] done in 29ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[11939245ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[11939272ms] [LOG] [Fast Refresh] done in 98ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[12581124ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[12581151ms] [LOG] [Fast Refresh] done in 88ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[12584168ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[12585300ms] [LOG] [Fast Refresh] done in 1052ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[12602390ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[12602435ms] [LOG] [Fast Refresh] done in 147ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[12818193ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[12818217ms] [LOG] [Fast Refresh] done in 74ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[13053576ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[13053632ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3002/?_rsc=q3mOO9BClNZHexY7:0
+[13053646ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3002/?_rsc=q3mOO9BClNZHexY7:0
+[13053684ms] [ERROR] ./src/components/Hero.tsx:7:1
+Module not found: Can't resolve './AnimatedBorder'
+   5 | import { MODULE_CODE, MODULE_NAME, REVIEW_MONTH, REVIEW_YEAR } from "@/data/employees";
+   6 | import type { Employee } from "@/types";
+>  7 | import { AnimatedBorder } from "./AnimatedBorder";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import { EmployeeCard } from "./EmployeeCard";
+   9 | import styles from "./Hero.module.css";
+  10 |
+
+Import traces:
+  Client Component Browser:
+    ./src/components/Hero.tsx [Client Component Browser]
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/Hero.tsx [Client Component SSR]
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:3318
+[13053718ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3002/:0
+[13053742ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3002/_next/static/chunks/node_modules_react-dom_0kla17-._.js:15305
+[13053753ms] Error: ./src/components/Hero.tsx:7:1
+Module not found: Can't resolve './AnimatedBorder'
+   5 | import { MODULE_CODE, MODULE_NAME, REVIEW_MONTH, REVIEW_YEAR } from "@/data/employees";
+   6 | import type { Employee } from "@/types";
+>  7 | import { AnimatedBorder } from "./AnimatedBorder";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import { EmployeeCard } from "./EmployeeCard";
+   9 | import styles from "./Hero.module.css";
+  10 |
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/components/Hero.tsx [Client Component Browser]
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/Hero.tsx [Client Component SSR]
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+    at <unknown> (Error: ./src/components/Hero.tsx:7:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at Object.getCompilationErrors (file:///Users/samir/Desktop/Project/Closer/closure/node_modules/next/dist/server/dev/hot-reloader-turbopack.js:1186:59)
+    at DevBundlerService.getCompilationError (file:///Users/samir/Desktop/Project/Closer/closure/node_modules/next/dist/server/lib/dev-bundler-service.js:44:55)
+    at DevServer.getCompilationError (file:///Users/samir/Desktop/Project/Closer/closure/node_modules/next/dist/server/dev/next-dev-server.js:720:42)
+    at DevServer.findPageComponents (file:///Users/samir/Desktop/Project/Closer/closure/node_modules/next/dist/server/dev/next-dev-server.js:690:43)
+    at async DevServer.renderErrorToResponseImpl (file:///Users/samir/Desktop/Project/Closer/closure/node_modules/next/dist/server/base-server.js:1753:26)
+[13053755ms] [LOG] [HMR] connected @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1gdrd03._.js:1226
+[13053756ms] [ERROR] ./src/components/Hero.tsx:7:1
+Module not found: Can't resolve './AnimatedBorder'
+   5 | import { MODULE_CODE, MODULE_NAME, REVIEW_MONTH, REVIEW_YEAR } from "@/data/employees";
+   6 | import type { Employee } from "@/types";
+>  7 | import { AnimatedBorder } from "./AnimatedBorder";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import { EmployeeCard } from "./EmployeeCard";
+   9 | import styles from "./Hero.module.css";
+  10 |
+
+Import traces:
+  Client Component Browser:
+    ./src/components/Hero.tsx [Client Component Browser]
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/Hero.tsx [Client Component SSR]
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1gdrd03._.js:1945
+[13053793ms] [ERROR] ./src/components/Hero.tsx:7:1
+Module not found: Can't resolve './AnimatedBorder'
+   5 | import { MODULE_CODE, MODULE_NAME, REVIEW_MONTH, REVIEW_YEAR } from "@/data/employees";
+   6 | import type { Employee } from "@/types";
+>  7 | import { AnimatedBorder } from "./AnimatedBorder";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import { EmployeeCard } from "./EmployeeCard";
+   9 | import styles from "./Hero.module.css";
+  10 |
+
+Import traces:
+  Client Component Browser:
+    ./src/components/Hero.tsx [Client Component Browser]
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/Hero.tsx [Client Component SSR]
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1gdrd03._.js:1945
+[13053860ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1gdrd03._.js:1226
+[13054001ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1gdrd03._.js:1226
+[13054066ms] [LOG] [Fast Refresh] done in 48ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1gdrd03._.js:1226
+[13054235ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[13054256ms] [LOG] [HMR] connected @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[13252874ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[13252915ms] [LOG] [Fast Refresh] done in 83ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[13255004ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[13255030ms] [LOG] [Fast Refresh] done in 73ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[13427945ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[13427986ms] [LOG] [Fast Refresh] done in 114ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[13431630ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[13431658ms] [LOG] [Fast Refresh] done in 39ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[14132952ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[14133057ms] [LOG] [Fast Refresh] done in 184ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[14145418ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[14145544ms] [LOG] [Fast Refresh] done in 111ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[14156142ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[14156195ms] [LOG] [Fast Refresh] done in 111ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[14356446ms] [LOG] [HMR] connected @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[14372592ms] [LOG] [HMR] connected @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[52782153ms] [ERROR] WebSocket connection to 'ws://localhost:3002/_next/webpack-hmr?id=1hRD-M4h9WtM2Ws94NjAS' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_client_0r5nbpw._.js:13422
+[52783158ms] [ERROR] WebSocket connection to 'ws://localhost:3002/_next/webpack-hmr?id=1hRD-M4h9WtM2Ws94NjAS' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_client_0r5nbpw._.js:13422
+[52784160ms] [ERROR] WebSocket connection to 'ws://localhost:3002/_next/webpack-hmr?id=1hRD-M4h9WtM2Ws94NjAS' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_client_0r5nbpw._.js:13422
+[52785164ms] [ERROR] WebSocket connection to 'ws://localhost:3002/_next/webpack-hmr?id=1hRD-M4h9WtM2Ws94NjAS' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_client_0r5nbpw._.js:13422
+[52786167ms] [ERROR] WebSocket connection to 'ws://localhost:3002/_next/webpack-hmr?id=1hRD-M4h9WtM2Ws94NjAS' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_client_0r5nbpw._.js:13422
+[52791174ms] [ERROR] WebSocket connection to 'ws://localhost:3002/_next/webpack-hmr?id=1hRD-M4h9WtM2Ws94NjAS' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_client_0r5nbpw._.js:13422
+[52796181ms] [ERROR] WebSocket connection to 'ws://localhost:3002/_next/webpack-hmr?id=1hRD-M4h9WtM2Ws94NjAS' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_client_0r5nbpw._.js:13422
+[52796758ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3002/photos/kadyrov.png:0
+[52796758ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3002/_next/image?url=%2Fimages%2Falabuga-logo.png&w=128&q=75:0
+[52796758ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3002/photos/nikita.png:0
+[52904262ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[52904272ms] [LOG] [HMR] connected @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[53798295ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[53798484ms] [LOG] [Fast Refresh] done in 291ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[53802504ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[53804124ms] [LOG] [Fast Refresh] done in 1600ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[53804635ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[53804968ms] [LOG] [Fast Refresh] done in 455ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[53804977ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[53805158ms] [ERROR] ./src/components/GoalsView.tsx:122:7
+Expression expected
+  120 |       </div>
+  121 |
+> 122 |       <div className="mx-auto max-w-4xl px-6 py-8 lg:px-8">
+      |       ^
+  123 |         <div className="mb-8 max-w-md">
+  124 |           <TabSwitcher
+  125 |             active={activeTab}
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./src/components/GoalsView.tsx [Client Component Browser]
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/GoalsView.tsx [Client Component SSR]
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component] @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:3318
+[53805770ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[53806017ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3002/?_rsc=q3mOO9BClNZHexY7:0
+[53806020ms] [ERROR] ./src/components/GoalsView.tsx:122:7
+Expression expected
+  120 |       </div>
+  121 |
+> 122 |       <div className="mx-auto max-w-4xl px-6 py-8 lg:px-8">
+      |       ^
+  123 |         <div className="mb-8 max-w-md">
+  124 |           <TabSwitcher
+  125 |             active={activeTab}
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./src/components/GoalsView.tsx [Client Component Browser]
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/GoalsView.tsx [Client Component SSR]
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component] @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:3318
+[53806020ms] [ERROR] ./src/components/GoalsView.tsx:122:7
+Expression expected
+  120 |       </div>
+  121 |
+> 122 |       <div className="mx-auto max-w-4xl px-6 py-8 lg:px-8">
+      |       ^
+  123 |         <div className="mb-8 max-w-md">
+  124 |           <TabSwitcher
+  125 |             active={activeTab}
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./src/components/GoalsView.tsx [Client Component Browser]
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/GoalsView.tsx [Client Component SSR]
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component] @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:3318
+[53806220ms] [ERROR] ./src/components/GoalsView.tsx:122:7
+Expression expected
+  120 |       </div>
+  121 |
+> 122 |       <div className="mx-auto max-w-4xl px-6 py-8 lg:px-8">
+      |       ^
+  123 |         <div className="mb-8 max-w-md">
+  124 |           <TabSwitcher
+  125 |             active={activeTab}
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./src/components/GoalsView.tsx [Client Component Browser]
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/GoalsView.tsx [Client Component SSR]
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component] @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:3318
+[53806345ms] [ERROR] ./src/components/GoalsView.tsx:122:7
+Expression expected
+  120 |       </div>
+  121 |
+> 122 |       <div className="mx-auto max-w-4xl px-6 py-8 lg:px-8">
+      |       ^
+  123 |         <div className="mb-8 max-w-md">
+  124 |           <TabSwitcher
+  125 |             active={activeTab}
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./src/components/GoalsView.tsx [Client Component Browser]
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/GoalsView.tsx [Client Component SSR]
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component] @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:3318
+[53806502ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3002/?_rsc=q3mOO9BClNZHexY7:0
+[53806503ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[53806503ms] [ERROR] ./src/components/GoalsView.tsx:110:7
+Expression expected
+  108 |       </div>
+  109 |
+> 110 |       <div className="mx-auto max-w-4xl px-6 py-8 lg:px-8">
+      |       ^
+  111 |         <div className="mb-8 max-w-md">
+  112 |           <TabSwitcher
+  113 |             active={activeTab}
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./src/components/GoalsView.tsx [Client Component Browser]
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/GoalsView.tsx [Client Component SSR]
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component] @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:3318
+[53806800ms] [ERROR] ./src/components/GoalsView.tsx:110:7
+Expression expected
+  108 |       </div>
+  109 |
+> 110 |       <div className="mx-auto max-w-4xl px-6 py-8 lg:px-8">
+      |       ^
+  111 |         <div className="mb-8 max-w-md">
+  112 |           <TabSwitcher
+  113 |             active={activeTab}
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./src/components/GoalsView.tsx [Client Component Browser]
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/GoalsView.tsx [Client Component SSR]
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component] @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:3318
+[53806867ms] [ERROR] ./src/components/GoalsView.tsx:110:7
+Expression expected
+  108 |       </div>
+  109 |
+> 110 |       <div className="mx-auto max-w-4xl px-6 py-8 lg:px-8">
+      |       ^
+  111 |         <div className="mb-8 max-w-md">
+  112 |           <TabSwitcher
+  113 |             active={activeTab}
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./src/components/GoalsView.tsx [Client Component Browser]
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/GoalsView.tsx [Client Component SSR]
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component] @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:3318
+[53807051ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3002/:0
+[53807303ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3002/_next/static/chunks/node_modules_react-dom_0kla17-._.js:15305
+[53807316ms] Error: ./src/components/GoalsView.tsx:110:7
+Expression expected
+  108 |       </div>
+  109 |
+> 110 |       <div className="mx-auto max-w-4xl px-6 py-8 lg:px-8">
+      |       ^
+  111 |         <div className="mb-8 max-w-md">
+  112 |           <TabSwitcher
+  113 |             active={activeTab}
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./src/components/GoalsView.tsx [Client Component Browser]
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/GoalsView.tsx [Client Component SSR]
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+
+    at <unknown> (Error: ./src/components/GoalsView.tsx:110:7)
+    at Object.getCompilationErrors (file:///Users/samir/Desktop/Project/Closer/closure/node_modules/next/dist/server/dev/hot-reloader-turbopack.js:1186:59)
+    at DevBundlerService.getCompilationError (file:///Users/samir/Desktop/Project/Closer/closure/node_modules/next/dist/server/lib/dev-bundler-service.js:44:55)
+    at DevServer.getCompilationError (file:///Users/samir/Desktop/Project/Closer/closure/node_modules/next/dist/server/dev/next-dev-server.js:720:42)
+    at DevServer.findPageComponents (file:///Users/samir/Desktop/Project/Closer/closure/node_modules/next/dist/server/dev/next-dev-server.js:690:43)
+    at async DevServer.renderErrorToResponseImpl (file:///Users/samir/Desktop/Project/Closer/closure/node_modules/next/dist/server/base-server.js:1753:26)
+[53807417ms] [LOG] [HMR] connected @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1gdrd03._.js:1226
+[53807427ms] [ERROR] ./src/components/GoalsView.tsx:110:7
+Expression expected
+  108 |       </div>
+  109 |
+> 110 |       <div className="mx-auto max-w-4xl px-6 py-8 lg:px-8">
+      |       ^
+  111 |         <div className="mb-8 max-w-md">
+  112 |           <TabSwitcher
+  113 |             active={activeTab}
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./src/components/GoalsView.tsx [Client Component Browser]
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/GoalsView.tsx [Client Component SSR]
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component] @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1gdrd03._.js:1945
+[53807440ms] [ERROR] ./src/components/GoalsView.tsx:110:7
+Expression expected
+  108 |       </div>
+  109 |
+> 110 |       <div className="mx-auto max-w-4xl px-6 py-8 lg:px-8">
+      |       ^
+  111 |         <div className="mb-8 max-w-md">
+  112 |           <TabSwitcher
+  113 |             active={activeTab}
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./src/components/GoalsView.tsx [Client Component Browser]
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/GoalsView.tsx [Client Component SSR]
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component] @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1gdrd03._.js:1945
+[53807535ms] [ERROR] ./src/components/GoalsView.tsx:110:7
+Expression expected
+  108 |       </div>
+  109 |
+> 110 |       <div className="mx-auto max-w-4xl px-6 py-8 lg:px-8">
+      |       ^
+  111 |         <div className="mb-8 max-w-md">
+  112 |           <TabSwitcher
+  113 |             active={activeTab}
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./src/components/GoalsView.tsx [Client Component Browser]
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/GoalsView.tsx [Client Component SSR]
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component] @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1gdrd03._.js:1945
+[53807540ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1gdrd03._.js:1226
+[53807548ms] [ERROR] ./src/components/GoalsView.tsx:110:7
+Expression expected
+  108 |       </div>
+  109 |
+> 110 |       <div className="mx-auto max-w-4xl px-6 py-8 lg:px-8">
+      |       ^
+  111 |         <div className="mb-8 max-w-md">
+  112 |           <TabSwitcher
+  113 |             active={activeTab}
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./src/components/GoalsView.tsx [Client Component Browser]
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/GoalsView.tsx [Client Component SSR]
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component] @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1gdrd03._.js:1945
+[53807575ms] [ERROR] ./src/components/GoalsView.tsx:110:7
+Expression expected
+  108 |       </div>
+  109 |
+> 110 |       <div className="mx-auto max-w-4xl px-6 py-8 lg:px-8">
+      |       ^
+  111 |         <div className="mb-8 max-w-md">
+  112 |           <TabSwitcher
+  113 |             active={activeTab}
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./src/components/GoalsView.tsx [Client Component Browser]
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/GoalsView.tsx [Client Component SSR]
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component] @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1gdrd03._.js:1945
+[53807644ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1gdrd03._.js:1226
+[53807740ms] [ERROR] ./src/components/GoalsView.tsx:110:7
+Expression expected
+  108 |       </div>
+  109 |
+> 110 |       <div className="mx-auto max-w-4xl px-6 py-8 lg:px-8">
+      |       ^
+  111 |         <div className="mb-8 max-w-md">
+  112 |           <TabSwitcher
+  113 |             active={activeTab}
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./src/components/GoalsView.tsx [Client Component Browser]
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/GoalsView.tsx [Client Component SSR]
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component] @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1gdrd03._.js:1945
+[53807807ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1gdrd03._.js:1226
+[53831845ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1gdrd03._.js:1226
+[53831928ms] [LOG] [Fast Refresh] done in 21ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1gdrd03._.js:1226
+[53832311ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[53832350ms] [LOG] [HMR] connected @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[53858070ms] [ERROR] WebSocket connection to 'ws://localhost:3002/_next/webpack-hmr?id=N7wmJKkIW7jkNwBHU8OcJ' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_client_0r5nbpw._.js:13422
+[53859241ms] [ERROR] WebSocket connection to 'ws://localhost:3002/_next/webpack-hmr?id=N7wmJKkIW7jkNwBHU8OcJ' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_client_0r5nbpw._.js:13422
+[53860428ms] [ERROR] WebSocket connection to 'ws://localhost:3002/_next/webpack-hmr?id=N7wmJKkIW7jkNwBHU8OcJ' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_client_0r5nbpw._.js:13422
+[53861717ms] [ERROR] WebSocket connection to 'ws://localhost:3002/_next/webpack-hmr?id=N7wmJKkIW7jkNwBHU8OcJ' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_client_0r5nbpw._.js:13422
+[53862923ms] [ERROR] WebSocket connection to 'ws://localhost:3002/_next/webpack-hmr?id=N7wmJKkIW7jkNwBHU8OcJ' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_client_0r5nbpw._.js:13422
+[53867983ms] [ERROR] WebSocket connection to 'ws://localhost:3002/_next/webpack-hmr?id=N7wmJKkIW7jkNwBHU8OcJ' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_client_0r5nbpw._.js:13422
+[53873116ms] [ERROR] WebSocket connection to 'ws://localhost:3002/_next/webpack-hmr?id=N7wmJKkIW7jkNwBHU8OcJ' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_client_0r5nbpw._.js:13422
+[53878143ms] [ERROR] WebSocket connection to 'ws://localhost:3002/_next/webpack-hmr?id=N7wmJKkIW7jkNwBHU8OcJ' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_client_0r5nbpw._.js:13422
+[53883260ms] [ERROR] WebSocket connection to 'ws://localhost:3002/_next/webpack-hmr?id=N7wmJKkIW7jkNwBHU8OcJ' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_client_0r5nbpw._.js:13422
+[53888533ms] [ERROR] WebSocket connection to 'ws://localhost:3002/_next/webpack-hmr?id=N7wmJKkIW7jkNwBHU8OcJ' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_client_0r5nbpw._.js:13422
+[53893894ms] [ERROR] WebSocket connection to 'ws://localhost:3002/_next/webpack-hmr?id=N7wmJKkIW7jkNwBHU8OcJ' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_client_0r5nbpw._.js:13422
+[53898920ms] [ERROR] WebSocket connection to 'ws://localhost:3002/_next/webpack-hmr?id=N7wmJKkIW7jkNwBHU8OcJ' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_client_0r5nbpw._.js:13422
+[53935288ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[53935318ms] [LOG] [HMR] connected @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[53988147ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[53989091ms] [LOG] [Fast Refresh] done in 916ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[54048693ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[54048694ms] [LOG] [Fast Refresh] done in 1ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[54459554ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[54459917ms] [LOG] [Fast Refresh] done in 551ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[54465090ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[54465354ms] [LOG] [Fast Refresh] done in 331ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[54472917ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[54472933ms] [LOG] [Fast Refresh] done in 83ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477

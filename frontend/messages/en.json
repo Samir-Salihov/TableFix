@@ -1,0 +1,520 @@
+{
+  "common": {
+    "appName": "TableFix",
+    "adminTitle": "TableFix Admin",
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Retry"
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "toggle": "Toggle theme"
+  },
+  "toasts": {
+    "uploadSuccess": "Table processed successfully",
+    "uploadFailed": "Upload failed",
+    "templateCreated": "Template created",
+    "templateUpdated": "Template updated",
+    "templateDeleted": "Template deleted",
+    "webhookCreated": "Webhook created",
+    "webhookDeleted": "Webhook deleted",
+    "webhookTestSuccess": "Test webhook sent successfully",
+    "webhookTestFailed": "Test webhook failed",
+    "settingsSaved": "Settings saved",
+    "settingsFailed": "Failed to save settings",
+    "roleUpdated": "Role updated",
+    "userUpdated": "User updated",
+    "userApproved": "User approved",
+    "userRejected": "User rejected"
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Manage your profile, language, and appearance",
+    "profile": {
+      "title": "Profile",
+      "name": "Display name",
+      "namePlaceholder": "Your name",
+      "avatar": "Avatar",
+      "avatarPlaceholder": "https://example.com/avatar.png",
+      "avatarHint": "Upload an image or paste a link to your avatar",
+      "avatarUploadTab": "Upload file",
+      "avatarUrlTab": "Paste link",
+      "avatarUploadButton": "Choose image",
+      "avatarUploadHint": "JPEG, PNG or WebP up to 2 MB",
+      "save": "Save profile"
+    },
+    "locale": {
+      "title": "Language",
+      "description": "Interface language. Saved to your account."
+    },
+    "theme": {
+      "title": "Theme",
+      "description": "Switch between light and dark mode."
+    },
+    "accent": {
+      "title": "Accent color",
+      "description": "Choose a deep warm accent for buttons and highlights.",
+      "stone": "Stone",
+      "amber": "Amber",
+      "orange": "Orange",
+      "rose": "Rose"
+    },
+    "saved": "Settings saved",
+    "loadError": "Failed to load settings",
+    "retry": "Retry",
+    "assignees": {
+      "title": "Assignees and Gmail",
+      "name": "Name",
+      "email": "Gmail address",
+      "add": "Add assignee",
+      "empty": "No assignees yet",
+      "loading": "Loading...",
+      "created": "Assignee added",
+      "createFailed": "Failed to add assignee",
+      "delete": "Delete",
+      "deleteFailed": "Failed to delete",
+      "connectGmail": "Connect Gmail",
+      "connectFailed": "Failed to start Gmail connection",
+      "gmailConnected": "Gmail connected",
+      "gmailNotConnected": "Gmail not connected"
+    }
+  },
+  "auth": {
+    "login": "Sign in",
+    "register": "Sign up",
+    "email": "Email",
+    "password": "Password",
+    "username": "Username",
+    "usernamePlaceholder": "Username",
+    "createAccount": "Create Account",
+    "signInTitle": "Sign in to TableFix",
+    "orUseEmail": "or use your email account",
+    "welcomeBack": "Welcome Back!",
+    "welcomeBackDesc": "To keep connected with us please login with your personal info",
+    "helloFriend": "Hello Friend!",
+    "helloFriendDesc": "Enter your personal details and start your journey with us",
+    "switchToLogin": "SIGN IN",
+    "switchToRegister": "SIGN UP",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "loginButton": "Sign in",
+    "registerButton": "Create account",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "loginSuccess": "Signed in successfully",
+    "registerSuccess": "Account created",
+    "invalidCredentials": "Invalid email or password",
+    "emailTaken": "This email is already registered",
+    "alreadyApproved": "Admin approved this email — please sign in",
+    "alreadyPending": "Registration is already pending approval",
+    "emailBlocked": "This email is blocked",
+    "pendingApproval": "Your account is pending admin approval",
+    "accountBlocked": "This account has been blocked",
+    "logout": "Sign out",
+    "pending": {
+      "title": "Awaiting approval",
+      "description": "You are at the admin approval stage. Your account will be activated after review.",
+      "wait": "Please wait. To speed up the process, message the admin on Telegram.",
+      "contactAdmin": "Message @samik_qwer",
+      "backToLogin": "Back to sign in"
+    }
+  },
+  "validation": {
+    "required": "This field is required",
+    "invalidEmail": "Enter a valid email address",
+    "minLength": "Minimum 8 characters",
+    "invalidUrl": "Enter a valid URL"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "upload": "Upload",
+    "history": "History",
+    "templates": "Templates",
+    "webhooks": "Webhooks",
+    "settings": "Settings",
+    "onboarding": "Training",
+    "admin": "Admin",
+    "collapseMenu": "Collapse menu",
+    "expandMenu": "Expand menu"
+  },
+  "dashboard": {
+    "welcome": "Welcome",
+    "subtitle": "Upload tables, validate Gmail addresses, and distribute leads",
+    "uploadAction": "Upload table",
+    "historyAction": "View history"
+  },
+  "upload": {
+    "title": "Upload table",
+    "subtitle": "Upload a CRM export (.xlsx, .xls, .html) — format is detected automatically",
+    "fileSection": "File and assignees",
+    "dropLabel": "Drag and drop a file here or click to browse",
+    "dropHint": "Supports .xlsx, .xls (HTML), .html",
+    "invalidType": "Unsupported file format",
+    "analyzing": "Analyzing table format...",
+    "pipelineTitle": "Processing stages",
+    "rows": "rows",
+    "assigneesLabel": "Assignees",
+    "addAssignee": "Add assignee",
+    "assigneePlaceholder": "Assignee name",
+    "assigneeEmailPlaceholder": "Assignee Gmail",
+    "process": "Process",
+    "processing": "Processing...",
+    "status": {
+      "pending": "Task queued...",
+      "processing": "Validating email addresses...",
+      "distributing": "Distributing leads..."
+    },
+    "templateLabel": "Filter template",
+    "noTemplate": "No template (default rules)",
+    "globalTemplate": "global",
+    "formatWizard": {
+      "title": "Column mapping",
+      "detected": "Format: {format}, rows: {rows}",
+      "idColumn": "ID column",
+      "nameColumn": "Name column",
+      "emailColumn": "Email column",
+      "extraColumns": "Extra columns",
+      "ignore": "Ignore",
+      "filter": "Filter",
+      "typoFix": "Fix Gmail typos",
+      "yes": "Yes",
+      "no": "No"
+    }
+  },
+  "templates": {
+    "title": "Filter templates",
+    "subtitle": "Save and reuse validation configurations",
+    "listTitle": "Your templates",
+    "create": "New template",
+    "createTitle": "Create template",
+    "editTitle": "Edit template",
+    "edit": "Edit",
+    "delete": "Delete",
+    "empty": "No templates yet",
+    "loadError": "Failed to load templates",
+    "retry": "Retry",
+    "globalBadge": "Global",
+    "form": {
+      "name": "Name",
+      "namePlaceholder": "My filter preset",
+      "description": "Description",
+      "descriptionPlaceholder": "Optional description",
+      "steps": "Validation steps",
+      "junkPatterns": "Custom junk patterns",
+      "junkPatternsPlaceholder": "One pattern per line",
+      "whitelist": "Domain whitelist",
+      "blacklist": "Domain blacklist",
+      "domainPlaceholder": "One domain per line",
+      "create": "Create",
+      "save": "Save",
+      "cancel": "Cancel"
+    },
+    "steps": {
+      "syntax": "Syntax check",
+      "gmail_only": "Gmail / domain filter",
+      "junk_pattern": "Junk pattern detection",
+      "duplicate": "Duplicate removal",
+      "smtp": "MX + SMTP verification"
+    }
+  },
+  "webhooks": {
+    "title": "Webhooks",
+    "subtitle": "Receive HTTP notifications when tasks complete or fail",
+    "addTitle": "Add webhook",
+    "listTitle": "Configured webhooks",
+    "empty": "No webhooks configured",
+    "loadError": "Failed to load webhooks",
+    "retry": "Retry",
+    "delete": "Delete",
+    "test": "Send test",
+    "inactive": "Inactive",
+    "form": {
+      "url": "Webhook URL",
+      "events": "Events",
+      "active": "Active",
+      "add": "Add webhook"
+    },
+    "events": {
+      "task_completed": "Task completed",
+      "task_failed": "Task failed"
+    },
+    "logs": {
+      "title": "Delivery history",
+      "empty": "No deliveries yet",
+      "event": "Event",
+      "status": "Status",
+      "attempt": "Attempt",
+      "time": "Time",
+      "noResponse": "No response"
+    }
+  },
+  "history": {
+    "title": "Upload history",
+    "subtitle": "List of processed tables",
+    "listTitle": "Uploaded tables",
+    "empty": "No uploads yet",
+    "loadError": "Failed to load history",
+    "retry": "Retry",
+    "download": "Download",
+    "analytics": "Analytics",
+    "stats": "Total: {total} · Valid: {valid} · Removed: {removed}",
+    "status": {
+      "pending": "Queued",
+      "processing": "Processing",
+      "completed": "Completed",
+      "failed": "Failed"
+    }
+  },
+  "analytics": {
+    "title": "Analytics",
+    "download": "Download cleaned table",
+    "openCampaign": "Mailing",
+    "pipelineTitle": "Processing stages",
+    "loadError": "Failed to load analytics",
+    "retry": "Retry",
+    "backToHistory": "Back to history",
+    "validRemovedChart": "Valid vs removed",
+    "distributionChart": "Distribution by assignee",
+    "removedTable": "Removed rows",
+    "stats": {
+      "total": "Total rows",
+      "valid": "Valid",
+      "removed": "Removed",
+      "duplicates": "Duplicates"
+    },
+    "table": {
+      "name": "Full name",
+      "email": "Email",
+      "reason": "Reason",
+      "empty": "No removed rows"
+    },
+    "reasons": {
+      "junk_pattern": "Junk pattern",
+      "non_gmail": "Non-Gmail",
+      "duplicate": "Duplicate",
+      "invalid_syntax": "Invalid syntax",
+      "smtp_failed": "SMTP failed"
+    }
+  },
+  "admin": {
+    "nav": {
+      "overview": "Overview",
+      "users": "Users",
+      "analytics": "Analytics",
+      "templates": "Templates",
+      "settings": "Settings",
+      "logs": "Logs",
+      "backToApp": "Back to app",
+      "expandMenu": "Expand menu",
+      "collapseMenu": "Collapse menu"
+    },
+    "overview": {
+      "title": "Admin overview",
+      "subtitle": "User activity and registration metrics",
+      "loadError": "Failed to load overview",
+      "retry": "Retry",
+      "empty": "No signup data yet",
+      "signupChartTitle": "Daily signups (30 days)",
+      "signupLabel": "Signups",
+      "stats": {
+        "totalUsers": "Total users",
+        "activeUsers": "Active (7 days)",
+        "pendingUsers": "Pending approval",
+        "newUsers": "New (30 days)"
+      }
+    },
+    "users": {
+      "title": "Users",
+      "subtitle": "Manage accounts, roles, and access",
+      "listTitle": "All users",
+      "tabPending": "Pending approval",
+      "tabAll": "All users",
+      "tabBlocked": "Blocked",
+      "loadError": "Failed to load users",
+      "retry": "Retry",
+      "searchPlaceholder": "Search by email or name",
+      "email": "Email",
+      "name": "Name",
+      "password": "Password",
+      "role": "Role",
+      "tasks": "Tables",
+      "lastLogin": "Last login",
+      "status": "Status",
+      "actions": "Actions",
+      "never": "Never",
+      "blocked": "Blocked",
+      "active": "Active",
+      "statusPending": "Pending",
+      "statusActive": "Active",
+      "statusBlocked": "Blocked",
+      "approve": "Approve",
+      "reject": "Reject",
+      "pendingReminder": "{count} user(s) awaiting approval",
+      "makeAdmin": "Make admin",
+      "makeUser": "Make user",
+      "block": "Block",
+      "unblock": "Unblock",
+      "roles": {
+        "user": "User",
+        "admin": "Admin"
+      }
+    },
+    "analytics": {
+      "title": "Global analytics",
+      "subtitle": "Platform-wide processing statistics",
+      "loadError": "Failed to load analytics",
+      "retry": "Retry",
+      "empty": "No data for the selected period",
+      "chartTitle": "Processing trend (30 days)",
+      "chartSubtitle": "Tables, cleaned leads, and removed junk per day",
+      "stats": {
+        "tables": "Tables processed",
+        "leads": "Leads cleaned",
+        "junkRate": "Junk rate"
+      },
+      "chart": {
+        "tables": "Tables",
+        "leads": "Leads",
+        "removed": "Removed",
+        "peakDay": "Peak leads day",
+        "avgLeads": "Avg leads/day",
+        "avgTables": "Avg tables/day",
+        "totalRemoved": "Removed in period"
+      }
+    },
+    "templates": {
+      "title": "Global templates",
+      "subtitle": "Manage filter presets available to all users",
+      "create": "New global template",
+      "createTitle": "Create global template",
+      "editTitle": "Edit global template",
+      "listTitle": "Global templates",
+      "loadError": "Failed to load templates",
+      "retry": "Retry"
+    },
+    "settings": {
+      "title": "Validation settings",
+      "subtitle": "Global email validation configuration",
+      "formTitle": "Global settings",
+      "loadError": "Failed to load settings",
+      "retry": "Retry",
+      "smtpEnabled": "Enable SMTP verification",
+      "junkWords": "Global junk patterns",
+      "save": "Save settings"
+    },
+    "logs": {
+      "title": "System logs",
+      "subtitle": "Auth events and processing errors",
+      "listTitle": "Log entries",
+      "loadError": "Failed to load logs",
+      "retry": "Retry",
+      "typeFilter": "Log type",
+      "allTypes": "All types",
+      "dateFrom": "From date",
+      "dateTo": "To date",
+      "type": "Type",
+      "level": "Level",
+      "message": "Message",
+      "time": "Time",
+      "types": {
+        "auth": "Auth",
+        "processing": "Processing"
+      }
+    }
+  },
+  "pipeline": {
+    "format_review": "Format review",
+    "validating": "Email validation",
+    "distributing": "Distribution",
+    "ready": "Ready to mail",
+    "drafting": "Creating draft",
+    "sending": "Sending",
+    "sent": "Completed",
+    "partial_failure": "Partial failure"
+  },
+  "campaign": {
+    "title": "Mailing",
+    "loading": "Loading task...",
+    "pipelineTitle": "Processing status",
+    "stats": "Valid: {valid}, removed: {removed}",
+    "download": "Download file",
+    "analytics": "Analytics",
+    "mailingTitle": "Gmail mailing setup",
+    "mode": "Mailing mode",
+    "modePerAssignee": "Each assignee mails their leads (BCC)",
+    "modeSingleSender": "Single sender (BCC batches)",
+    "sender": "Sender",
+    "selectSender": "Select sender",
+    "template": "Message template",
+    "noTemplate": "No template",
+    "subject": "Subject",
+    "body": "Message body",
+    "sending": "Sending...",
+    "createCampaign": "Create campaign",
+    "created": "Campaign created",
+    "createFailed": "Failed to create campaign",
+    "saveDraft": "Save draft to Gmail",
+    "draftCreated": "Draft saved to Gmail",
+    "draftFailed": "Failed to create draft",
+    "send": "Send mailing",
+    "sendStarted": "Mailing started",
+    "sendFailed": "Failed to start mailing",
+    "campaignStatus": "Status: {status}",
+    "sendStats": "Sent: {sent}, failed: {failed}"
+  },
+  "onboarding": {
+    "title": "Platform training",
+    "subtitle": "Step-by-step guide for every feature",
+    "openPage": "Open page",
+    "markComplete": "Mark section complete",
+    "finish": "Finish training",
+    "prompt": {
+      "title": "Complete the training",
+      "description": "Your account was approved. Walk through the guide to learn every part of TableFix.",
+      "cta": "Start training"
+    },
+    "sections": {
+      "welcome": {
+        "title": "Welcome",
+        "body": "TableFix cleans Gmail lead tables, removes junk, and distributes rows among your team.",
+        "steps": ["Use the sidebar to navigate", "Upload .xlsx files from the Upload page", "Track progress in History"]
+      },
+      "upload": {
+        "title": "Upload",
+        "body": "Upload a table with ID, name, and email columns. Add assignee names after processing.",
+        "steps": ["Drag and drop your .xlsx file", "Wait for validation to finish", "Enter assignee names and distribute"]
+      },
+      "history": {
+        "title": "History",
+        "body": "View past uploads, status, and download cleaned files.",
+        "steps": ["Open History from the sidebar", "Filter by status", "Download completed results"]
+      },
+      "analytics": {
+        "title": "Analytics",
+        "body": "See valid vs removed leads and per-assignee distribution.",
+        "steps": ["Open a completed task from History", "Review charts and removal reasons", "Use insights to improve lead quality"]
+      },
+      "templates": {
+        "title": "Templates",
+        "body": "Save filter presets for repeated validation settings.",
+        "steps": ["Create a template with junk patterns", "Select it when uploading", "Edit or delete your templates anytime"]
+      },
+      "webhooks": {
+        "title": "Webhooks",
+        "body": "Get HTTP notifications when tasks complete or fail.",
+        "steps": ["Add your endpoint URL", "Choose events", "Test delivery from the webhooks page"]
+      },
+      "settings": {
+        "title": "Settings",
+        "body": "Manage profile, avatar, language, theme, and accent color.",
+        "steps": ["Update your display name", "Upload avatar or paste a link", "Switch locale and appearance"]
+      },
+      "admin": {
+        "title": "Admin panel",
+        "body": "Approve users, view analytics, and manage global settings.",
+        "steps": ["Review pending registrations", "Approve or reject users", "Monitor platform activity"]
+      }
+    }
+  }
+}

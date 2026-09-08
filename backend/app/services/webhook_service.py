@@ -49,6 +49,35 @@ async def create_webhook(
     return webhook
 
 
+async def test_webhook(
+    db: AsyncSession,
+    user_id: uuid.UUID,
+    webhook_id: uuid.UUID,
+) -> tuple[int | None, bool]:
+    webhook = await db.get(WebhookConfig, webhook_id)
+    if webhook is None:
+        raise WebhookNotFoundError
+    if webhook.user_id != user_id:
+        raise WebhookAccessDeniedError
+
+    payload = _build_test_payload()
+    status_code = _send_webhook(webhook.url, payload)
+    success = status_code is not None and 200 <= status_code < 300
+
+    db.add(
+        WebhookLog(
+            webhook_config_id=webhook.id,
+            event="test.ping",
+            payload=payload,
+            status_code=status_code,
+            attempt=1,
+        )
+    )
+    await db.commit()
+
+    return status_code, success
+
+
 async def delete_webhook(
     db: AsyncSession,
     user_id: uuid.UUID,
@@ -61,6 +90,19 @@ async def delete_webhook(
         raise WebhookAccessDeniedError
     await db.delete(webhook)
     await db.commit()
+
+
+def _build_test_payload() -> dict:
+    return {
+        "event": "test.ping",
+        "taskId": None,
+        "stats": {
+            "total": 0,
+            "valid": 0,
+            "removed": 0,
+        },
+        "timestamp": datetime.now(UTC).isoformat(),
+    }
 
 
 def _build_payload(event: str, task: Task) -> dict:
